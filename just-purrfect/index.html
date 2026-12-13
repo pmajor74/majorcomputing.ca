@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Just PURRfect &middot; Major Computing</title>
+<meta name="description" content="A purring cat in your hand: stroke it, and feel it purr.">
+<style>
+  :root {
+    --bg: #14141A; --surface: #20202A; --rule: #2E2E3A;
+    --text: #E8E4DA; --muted: #8A8794; --accent: #E2B457;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.7 var(--sans); }
+  .wrap { width: min(68rem, 100% - 32px); margin-inline: auto; }
+  .read { width: min(44rem, 100% - 32px); margin-inline: auto; }
+  .top { background: var(--surface); border-bottom: 1px solid var(--rule); }
+  nav { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; padding: 18px 0; font-size: 14px; }
+  nav .mark { font-weight: 600; color: var(--accent); margin-right: auto; text-decoration: none; }
+  nav a:not(.mark) { color: var(--muted); text-decoration: none; }
+  nav a:not(.mark):hover, nav a.here { color: var(--accent); }
+  @media (max-width: 560px) { nav .mark { flex-basis: 100%; } nav { gap: 8px 18px; } }
+  header.title { padding: 20px 0 32px; }
+  h1, h2 { color: var(--accent); font-weight: 600; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 6px; }
+  h2 { font-size: 22px; margin: 36px 0 8px; }
+  .sub, .intro, .picker label, dd, footer { color: var(--muted); }
+  .sub { margin: 0; font-size: 15px; } .intro { font-size: 18px; }
+  .picker { margin: 16px 0 0; font-size: 14px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .picker select { font: inherit; font-size: 15px; padding: 8px 12px; border-radius: 10px; max-width: 100%;
+                   border: 1px solid var(--rule); background: var(--bg); color: var(--text); }
+  main { padding: 32px 0 56px; } main p { margin: 0 0 16px; }
+  ul { padding-left: 1.15em; } li { margin: 6px 0; } dl { margin: 0; }
+  dt { font-weight: 600; margin-top: 22px; } dd { margin: 4px 0 0; }
+  em { color: var(--text); font-style: normal; font-weight: 600; }
+  .note { background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent);
+          border-radius: 10px; padding: 16px 20px; margin: 20px 0; font-size: 16px; }
+  .note strong { color: var(--accent); }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+  footer { border-top: 1px solid var(--rule); background: var(--surface); padding: 30px 0 42px; font-size: 14.5px; }
+  footer p { margin: 0; }
+  [data-lang] { display: none; } [data-lang].on { display: block; } span[data-lang].on { display: inline; }
+  header.home { padding: 40px 0 36px; }
+  header.home .icon { width: 96px; height: 96px; border-radius: 22px; display: block; margin: 0 0 20px; }
+  header.home h1 { font-size: clamp(34px, 7vw, 52px); }
+  .tagline { margin: 6px 0 0; font-size: 19px; color: var(--text); }
+  .stores { display: flex; gap: 12px; flex-wrap: wrap; margin: 26px 0 0; }
+  .store { display: inline-flex; flex-direction: column; align-items: flex-start; min-width: 10.5rem;
+           padding: 10px 22px; border-radius: 12px; border: 1px solid var(--rule); background: var(--bg);
+           color: var(--accent); font-size: 17px; font-weight: 600; line-height: 1.3; text-decoration: none; }
+  .store small { color: var(--muted); font-size: 12px; font-weight: 400; }
+  .store:hover, .store:focus-visible { border-color: var(--accent); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 14px; padding: 36px 0 56px; }
+  .card { display: block; padding: 18px 22px; border-radius: 12px; border: 1px solid var(--rule);
+          background: var(--surface); color: var(--accent); font-weight: 600; text-decoration: none; }
+  .card:hover, .card:focus-visible { border-color: var(--accent); }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <nav>
+      <a class="mark" href="./"><span data-lang="en" class="on">Just PURRfect</span><span data-lang="fr">Just PURRfect</span><span data-lang="es">Just PURRfect</span><span data-lang="de">Just PURRfect</span><span data-lang="it">Just PURRfect</span><span data-lang="pl">Just PURRfect</span><span data-lang="pt">Just PURRfect</span><span data-lang="tr">Just PURRfect</span><span data-lang="id">Just PURRfect</span><span data-lang="ja">Just PURRfect</span><span data-lang="ko">Just PURRfect</span><span data-lang="hi">Just PURRfect</span><span data-lang="zh">Just PURRfect</span><span data-lang="ru">Just PURRfect</span><span data-lang="uk">Just PURRfect</span><span data-lang="nl">Just PURRfect</span><span data-lang="sv">Just PURRfect</span><span data-lang="th">Just PURRfect</span><span data-lang="vi">Just PURRfect</span><span data-lang="zh-Hant">Just PURRfect</span></a>
+      <a href="support.html"><span data-lang="en" class="on">Support</span><span data-lang="fr">Assistance</span><span data-lang="es">Asistencia</span><span data-lang="de">Hilfe</span><span data-lang="it">Assistenza</span><span data-lang="pl">Pomoc</span><span data-lang="pt">Suporte</span><span data-lang="tr">Destek</span><span data-lang="id">Bantuan</span><span data-lang="ja">サポート</span><span data-lang="ko">고객 지원</span><span data-lang="hi">सहायता</span><span data-lang="zh">支持</span><span data-lang="ru">Поддержка</span><span data-lang="uk">Підтримка</span><span data-lang="nl">Ondersteuning</span><span data-lang="sv">Support</span><span data-lang="th">การสนับสนุน</span><span data-lang="vi">Hỗ trợ</span><span data-lang="zh-Hant">支援</span></a>
+      <a href="privacy.html"><span data-lang="en" class="on">Privacy Policy</span><span data-lang="fr">Confidentialité</span><span data-lang="es">Privacidad</span><span data-lang="de">Datenschutz</span><span data-lang="it">Privacy</span><span data-lang="pl">Prywatność</span><span data-lang="pt">Privacidade</span><span data-lang="tr">Gizlilik</span><span data-lang="id">Privasi</span><span data-lang="ja">プライバシー</span><span data-lang="ko">개인정보</span><span data-lang="hi">गोपनीयता</span><span data-lang="zh">隐私政策</span><span data-lang="ru">Политика конфиденциальности</span><span data-lang="uk">Політика конфіденційності</span><span data-lang="nl">Privacybeleid</span><span data-lang="sv">Integritetspolicy</span><span data-lang="th">นโยบายความเป็นส่วนตัว</span><span data-lang="vi">Chính sách quyền riêng tư</span><span data-lang="zh-Hant">隱私權政策</span></a>
+    </nav>
+  </div>
+  <header class="read title home">
+    <h1><span data-lang="en" class="on">Just PURRfect</span><span data-lang="fr">Just PURRfect</span><span data-lang="es">Just PURRfect</span><span data-lang="de">Just PURRfect</span><span data-lang="it">Just PURRfect</span><span data-lang="pl">Just PURRfect</span><span data-lang="pt">Just PURRfect</span><span data-lang="tr">Just PURRfect</span><span data-lang="id">Just PURRfect</span><span data-lang="ja">Just PURRfect</span><span data-lang="ko">Just PURRfect</span><span data-lang="hi">Just PURRfect</span><span data-lang="zh">Just PURRfect</span><span data-lang="ru">Just PURRfect</span><span data-lang="uk">Just PURRfect</span><span data-lang="nl">Just PURRfect</span><span data-lang="sv">Just PURRfect</span><span data-lang="th">Just PURRfect</span><span data-lang="vi">Just PURRfect</span><span data-lang="zh-Hant">Just PURRfect</span></h1>
+    <p class="tagline"><span data-lang="en" class="on">A purring cat in your hand: stroke it, and feel it purr.</span><span data-lang="fr">Un chat qui ronronne dans votre main : caressez-le et sentez-le ronronner.</span><span data-lang="es">Un gato que ronronea en tu mano: acarícialo y siente su ronroneo.</span><span data-lang="de">Eine schnurrende Katze in Ihrer Hand: Streicheln Sie sie und spüren Sie ihr Schnurren.</span><span data-lang="it">Un gatto che fa le fusa nella tua mano: accarezzalo e senti le sue fusa.</span><span data-lang="pl">Mruczący kot w Twojej dłoni: pogłaszcz go i poczuj, jak mruczy.</span><span data-lang="pt">Um gato ronronando na sua mão: faça carinho e sinta o ronrom.</span><span data-lang="tr">Avucunuzda mırlayan bir kedi: onu okşayın ve mırıltısını hissedin.</span><span data-lang="id">Kucing yang mendengkur di tangan Anda: elus dia, dan rasakan dengkurannya.</span><span data-lang="ja">手の中でゴロゴロいう猫。なでると、ゴロゴロが手に伝わります。</span><span data-lang="ko">손안에서 골골거리는 고양이: 쓰다듬고 골골송을 느껴 보세요.</span><span data-lang="hi">आपके हाथ में घुरघुराती बिल्ली: उसे सहलाएँ और उसकी घुरघुराहट महसूस करें।</span><span data-lang="zh">手心里一只会打呼噜的猫：抚摸它，感受它的呼噜声。</span><span data-lang="ru">Мурлычущая кошка у вас в руке: погладьте её и почувствуйте, как она мурлычет.</span><span data-lang="uk">Муркотливий кіт у вашій руці: погладьте його й відчуйте, як він муркоче.</span><span data-lang="nl">Een spinnende kat in je hand: aai hem en voel hem spinnen.</span><span data-lang="sv">En spinnande katt i din hand: klappa den och känn hur den spinner.</span><span data-lang="th">แมวที่เพอร์อยู่ในมือคุณ แค่ลูบ ก็รู้สึกได้ว่ามันเพอร์</span><span data-lang="vi">Một chú mèo kêu gừ gừ trong tay bạn: vuốt ve nó và cảm nhận tiếng gừ gừ.</span><span data-lang="zh-Hant">捧在手裡的一隻貓：撫摸牠，感受牠打呼嚕。</span></p>
+    <div class="picker">
+      <label for="lang"><span data-lang="en" class="on">Language</span><span data-lang="fr">Langue</span><span data-lang="es">Idioma</span><span data-lang="de">Sprache</span><span data-lang="it">Lingua</span><span data-lang="pl">Język</span><span data-lang="pt">Idioma</span><span data-lang="tr">Dil</span><span data-lang="id">Bahasa</span><span data-lang="ja">言語</span><span data-lang="ko">언어</span><span data-lang="hi">भाषा</span><span data-lang="zh">语言</span><span data-lang="ru">Язык</span><span data-lang="uk">Мова</span><span data-lang="nl">Taal</span><span data-lang="sv">Språk</span><span data-lang="th">ภาษา</span><span data-lang="vi">Ngôn ngữ</span><span data-lang="zh-Hant">語言</span></label>
+      <select id="lang">
+      <option value="en" data-dir="ltr" data-title="Just PURRfect">English</option>
+      <option value="fr" data-dir="ltr" data-title="Just PURRfect">Français</option>
+      <option value="es" data-dir="ltr" data-title="Just PURRfect">Español</option>
+      <option value="de" data-dir="ltr" data-title="Just PURRfect">Deutsch</option>
+      <option value="it" data-dir="ltr" data-title="Just PURRfect">Italiano</option>
+      <option value="pl" data-dir="ltr" data-title="Just PURRfect">Polski</option>
+      <option value="pt" data-dir="ltr" data-title="Just PURRfect">Português (Brasil)</option>
+      <option value="tr" data-dir="ltr" data-title="Just PURRfect">Türkçe</option>
+      <option value="id" data-dir="ltr" data-title="Just PURRfect">Bahasa Indonesia</option>
+      <option value="ja" data-dir="ltr" data-title="Just PURRfect">日本語</option>
+      <option value="ko" data-dir="ltr" data-title="Just PURRfect">한국어</option>
+      <option value="hi" data-dir="ltr" data-title="Just PURRfect">हिन्दी</option>
+      <option value="zh" data-dir="ltr" data-title="Just PURRfect">简体中文</option>
+      <option value="ru" data-dir="ltr" data-title="Just PURRfect">Русский</option>
+      <option value="uk" data-dir="ltr" data-title="Just PURRfect">Українська</option>
+      <option value="nl" data-dir="ltr" data-title="Just PURRfect">Nederlands</option>
+      <option value="sv" data-dir="ltr" data-title="Just PURRfect">Svenska</option>
+      <option value="th" data-dir="ltr" data-title="Just PURRfect">ไทย</option>
+      <option value="vi" data-dir="ltr" data-title="Just PURRfect">Tiếng Việt</option>
+      <option value="zh-Hant" data-dir="ltr" data-title="Just PURRfect">繁體中文</option>
+      </select>
+    </div>
+  </header>
+</div>
+
+<div class="read cards">
+  <a class="card" href="privacy.html"><span data-lang="en" class="on">Privacy Policy</span><span data-lang="fr">Politique de confidentialité</span><span data-lang="es">Política de privacidad</span><span data-lang="de">Datenschutzerklärung</span><span data-lang="it">Informativa sulla privacy</span><span data-lang="pl">Polityka prywatności</span><span data-lang="pt">Política de Privacidade</span><span data-lang="tr">Gizlilik Politikası</span><span data-lang="id">Kebijakan Privasi</span><span data-lang="ja">プライバシーポリシー</span><span data-lang="ko">개인정보 처리방침</span><span data-lang="hi">गोपनीयता नीति</span><span data-lang="zh">隐私政策</span><span data-lang="ru">Политика конфиденциальности</span><span data-lang="uk">Політика конфіденційності</span><span data-lang="nl">Privacybeleid</span><span data-lang="sv">Integritetspolicy</span><span data-lang="th">นโยบายความเป็นส่วนตัว</span><span data-lang="vi">Chính sách quyền riêng tư</span><span data-lang="zh-Hant">隱私權政策</span></a>
+  <a class="card" href="support.html"><span data-lang="en" class="on">Support</span><span data-lang="fr">Assistance</span><span data-lang="es">Asistencia</span><span data-lang="de">Hilfe</span><span data-lang="it">Assistenza</span><span data-lang="pl">Pomoc</span><span data-lang="pt">Suporte</span><span data-lang="tr">Destek</span><span data-lang="id">Bantuan</span><span data-lang="ja">サポート</span><span data-lang="ko">고객 지원</span><span data-lang="hi">सहायता</span><span data-lang="zh">支持</span><span data-lang="ru">Поддержка</span><span data-lang="uk">Підтримка</span><span data-lang="nl">Ondersteuning</span><span data-lang="sv">Support</span><span data-lang="th">การสนับสนุน</span><span data-lang="vi">Hỗ trợ</span><span data-lang="zh-Hant">支援</span></a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Major Computing &middot;
+       <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a></p>
+  </div>
+</footer>
+
+<script>
+  var STORAGE_KEY = "just-purrfect-lang";
+  (function () {
+    var picker = document.getElementById('lang');
+    var codes = Array.prototype.map.call(picker.options, function (o) { return o.value; });
+    function match(tag) {
+      tag = String(tag || '').toLowerCase();
+      for (var i = 0; i < codes.length; i++) if (tag === codes[i].toLowerCase()) return codes[i];
+      for (var j = 0; j < codes.length; j++)
+        if (tag.split('-')[0] === codes[j].toLowerCase().split('-')[0]) return codes[j];
+      return null;
+    }
+    function choose(code, remember) {
+      if (codes.indexOf(code) < 0) return;
+      var all = document.querySelectorAll('[data-lang]');
+      for (var i = 0; i < all.length; i++)
+        all[i].classList.toggle('on', all[i].getAttribute('data-lang') === code);
+      picker.value = code;
+      var option = picker.options[picker.selectedIndex];
+      document.documentElement.lang = code;
+      document.documentElement.dir = option.getAttribute('data-dir') || 'ltr';
+      document.title = document.title.replace(/^[^\u00b7]*\u00b7/, option.getAttribute('data-title') + ' \u00b7');
+      if (remember) { try { localStorage.setItem(STORAGE_KEY, code); } catch (e) {} }
+    }
+    picker.addEventListener('change', function () { choose(picker.value, true); });
+    var wanted = null;
+    try {
+      var query = /[?&]lang=([A-Za-z-]+)/.exec(location.search);
+      wanted = match(query ? query[1] : location.hash.slice(1));
+    } catch (e) {}
+    if (!wanted) { try { wanted = match(localStorage.getItem(STORAGE_KEY)); } catch (e) {} }
+    var tags = navigator.languages || [navigator.language || 'en'];
+    for (var t = 0; !wanted && t < tags.length; t++) wanted = match(tags[t]);
+    if (wanted) choose(wanted, false);
+  }());
+</script>
+
+</body>
+</html>

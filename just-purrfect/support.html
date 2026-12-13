@@ -1,0 +1,1698 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support &middot; Just PURRfect</title>
+<meta name="description" content="Help and contact for Just PURRfect.">
+<style>
+  :root {
+    --bg: #14141A; --surface: #20202A; --rule: #2E2E3A;
+    --text: #E8E4DA; --muted: #8A8794; --accent: #E2B457;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.7 var(--sans); }
+  .wrap { width: min(68rem, 100% - 32px); margin-inline: auto; }
+  .read { width: min(44rem, 100% - 32px); margin-inline: auto; }
+  .top { background: var(--surface); border-bottom: 1px solid var(--rule); }
+  nav { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; padding: 18px 0; font-size: 14px; }
+  nav .mark { font-weight: 600; color: var(--accent); margin-right: auto; text-decoration: none; }
+  nav a:not(.mark) { color: var(--muted); text-decoration: none; }
+  nav a:not(.mark):hover, nav a.here { color: var(--accent); }
+  @media (max-width: 560px) { nav .mark { flex-basis: 100%; } nav { gap: 8px 18px; } }
+  header.title { padding: 20px 0 32px; }
+  h1, h2 { color: var(--accent); font-weight: 600; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 6px; }
+  h2 { font-size: 22px; margin: 36px 0 8px; }
+  .sub, .intro, .picker label, dd, footer { color: var(--muted); }
+  .sub { margin: 0; font-size: 15px; } .intro { font-size: 18px; }
+  .picker { margin: 16px 0 0; font-size: 14px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .picker select { font: inherit; font-size: 15px; padding: 8px 12px; border-radius: 10px; max-width: 100%;
+                   border: 1px solid var(--rule); background: var(--bg); color: var(--text); }
+  main { padding: 32px 0 56px; } main p { margin: 0 0 16px; }
+  ul { padding-left: 1.15em; } li { margin: 6px 0; } dl { margin: 0; }
+  dt { font-weight: 600; margin-top: 22px; } dd { margin: 4px 0 0; }
+  em { color: var(--text); font-style: normal; font-weight: 600; }
+  .note { background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent);
+          border-radius: 10px; padding: 16px 20px; margin: 20px 0; font-size: 16px; }
+  .note strong { color: var(--accent); }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+  footer { border-top: 1px solid var(--rule); background: var(--surface); padding: 30px 0 42px; font-size: 14.5px; }
+  footer p { margin: 0; }
+  [data-lang] { display: none; } [data-lang].on { display: block; } span[data-lang].on { display: inline; }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <nav>
+      <a class="mark" href="./"><span data-lang="en" class="on">Just PURRfect</span><span data-lang="fr">Just PURRfect</span><span data-lang="es">Just PURRfect</span><span data-lang="de">Just PURRfect</span><span data-lang="it">Just PURRfect</span><span data-lang="pl">Just PURRfect</span><span data-lang="pt">Just PURRfect</span><span data-lang="tr">Just PURRfect</span><span data-lang="id">Just PURRfect</span><span data-lang="ja">Just PURRfect</span><span data-lang="ko">Just PURRfect</span><span data-lang="hi">Just PURRfect</span><span data-lang="zh">Just PURRfect</span><span data-lang="ru">Just PURRfect</span><span data-lang="uk">Just PURRfect</span><span data-lang="nl">Just PURRfect</span><span data-lang="sv">Just PURRfect</span><span data-lang="th">Just PURRfect</span><span data-lang="vi">Just PURRfect</span><span data-lang="zh-Hant">Just PURRfect</span></a>
+      <a href="support.html" class="here"><span data-lang="en" class="on">Support</span><span data-lang="fr">Assistance</span><span data-lang="es">Asistencia</span><span data-lang="de">Hilfe</span><span data-lang="it">Assistenza</span><span data-lang="pl">Pomoc</span><span data-lang="pt">Suporte</span><span data-lang="tr">Destek</span><span data-lang="id">Bantuan</span><span data-lang="ja">サポート</span><span data-lang="ko">고객 지원</span><span data-lang="hi">सहायता</span><span data-lang="zh">支持</span><span data-lang="ru">Поддержка</span><span data-lang="uk">Підтримка</span><span data-lang="nl">Ondersteuning</span><span data-lang="sv">Support</span><span data-lang="th">การสนับสนุน</span><span data-lang="vi">Hỗ trợ</span><span data-lang="zh-Hant">支援</span></a>
+      <a href="privacy.html"><span data-lang="en" class="on">Privacy Policy</span><span data-lang="fr">Confidentialité</span><span data-lang="es">Privacidad</span><span data-lang="de">Datenschutz</span><span data-lang="it">Privacy</span><span data-lang="pl">Prywatność</span><span data-lang="pt">Privacidade</span><span data-lang="tr">Gizlilik</span><span data-lang="id">Privasi</span><span data-lang="ja">プライバシー</span><span data-lang="ko">개인정보</span><span data-lang="hi">गोपनीयता</span><span data-lang="zh">隐私政策</span><span data-lang="ru">Политика конфиденциальности</span><span data-lang="uk">Політика конфіденційності</span><span data-lang="nl">Privacybeleid</span><span data-lang="sv">Integritetspolicy</span><span data-lang="th">นโยบายความเป็นส่วนตัว</span><span data-lang="vi">Chính sách quyền riêng tư</span><span data-lang="zh-Hant">隱私權政策</span></a>
+    </nav>
+  </div>
+  <header class="read title">
+    <h1><span data-lang="en" class="on">Support</span><span data-lang="fr">Assistance</span><span data-lang="es">Asistencia</span><span data-lang="de">Hilfe</span><span data-lang="it">Assistenza</span><span data-lang="pl">Pomoc</span><span data-lang="pt">Suporte</span><span data-lang="tr">Destek</span><span data-lang="id">Bantuan</span><span data-lang="ja">サポート</span><span data-lang="ko">고객 지원</span><span data-lang="hi">सहायता</span><span data-lang="zh">支持</span><span data-lang="ru">Поддержка</span><span data-lang="uk">Підтримка</span><span data-lang="nl">Ondersteuning</span><span data-lang="sv">Support</span><span data-lang="th">การสนับสนุน</span><span data-lang="vi">Hỗ trợ</span><span data-lang="zh-Hant">支援</span></h1>
+    <p class="sub"><span data-lang="en" class="on">Updated 18 October 2026</span><span data-lang="fr">Mise à jour 18 octobre 2026</span><span data-lang="es">Actualizada 18 de octubre de 2026</span><span data-lang="de">Stand 18. Oktober 2026</span><span data-lang="it">Aggiornata 18 ottobre 2026</span><span data-lang="pl">Aktualizacja 18 października 2026</span><span data-lang="pt">Atualizada em 18 de outubro de 2026</span><span data-lang="tr">Güncellendi 18 Ekim 2026</span><span data-lang="id">Diperbarui 18 Oktober 2026</span><span data-lang="ja">更新日 2026年10月18日</span><span data-lang="ko">갱신일 2026년 10월 18일</span><span data-lang="hi">अद्यतन 18 अक्टूबर 2026</span><span data-lang="zh">更新日期 2026年10月18日</span><span data-lang="ru">Обновлено 18 октября 2026 г.</span><span data-lang="uk">Оновлено 18 жовтня 2026 р.</span><span data-lang="nl">Bijgewerkt 18 oktober 2026</span><span data-lang="sv">Uppdaterad 18 oktober 2026</span><span data-lang="th">อัปเดตเมื่อ 18 ตุลาคม 2026</span><span data-lang="vi">Cập nhật 18 tháng 10, 2026</span><span data-lang="zh-Hant">更新日期 2026年10月18日</span></p>
+    <div class="picker">
+      <label for="lang"><span data-lang="en" class="on">Language</span><span data-lang="fr">Langue</span><span data-lang="es">Idioma</span><span data-lang="de">Sprache</span><span data-lang="it">Lingua</span><span data-lang="pl">Język</span><span data-lang="pt">Idioma</span><span data-lang="tr">Dil</span><span data-lang="id">Bahasa</span><span data-lang="ja">言語</span><span data-lang="ko">언어</span><span data-lang="hi">भाषा</span><span data-lang="zh">语言</span><span data-lang="ru">Язык</span><span data-lang="uk">Мова</span><span data-lang="nl">Taal</span><span data-lang="sv">Språk</span><span data-lang="th">ภาษา</span><span data-lang="vi">Ngôn ngữ</span><span data-lang="zh-Hant">語言</span></label>
+      <select id="lang">
+      <option value="en" data-dir="ltr" data-title="Support">English</option>
+      <option value="fr" data-dir="ltr" data-title="Assistance">Français</option>
+      <option value="es" data-dir="ltr" data-title="Asistencia">Español</option>
+      <option value="de" data-dir="ltr" data-title="Hilfe">Deutsch</option>
+      <option value="it" data-dir="ltr" data-title="Assistenza">Italiano</option>
+      <option value="pl" data-dir="ltr" data-title="Pomoc">Polski</option>
+      <option value="pt" data-dir="ltr" data-title="Suporte">Português (Brasil)</option>
+      <option value="tr" data-dir="ltr" data-title="Destek">Türkçe</option>
+      <option value="id" data-dir="ltr" data-title="Bantuan">Bahasa Indonesia</option>
+      <option value="ja" data-dir="ltr" data-title="サポート">日本語</option>
+      <option value="ko" data-dir="ltr" data-title="고객 지원">한국어</option>
+      <option value="hi" data-dir="ltr" data-title="सहायता">हिन्दी</option>
+      <option value="zh" data-dir="ltr" data-title="支持">简体中文</option>
+      <option value="ru" data-dir="ltr" data-title="Поддержка">Русский</option>
+      <option value="uk" data-dir="ltr" data-title="Підтримка">Українська</option>
+      <option value="nl" data-dir="ltr" data-title="Ondersteuning">Nederlands</option>
+      <option value="sv" data-dir="ltr" data-title="Support">Svenska</option>
+      <option value="th" data-dir="ltr" data-title="การสนับสนุน">ไทย</option>
+      <option value="vi" data-dir="ltr" data-title="Hỗ trợ">Tiếng Việt</option>
+      <option value="zh-Hant" data-dir="ltr" data-title="支援">繁體中文</option>
+      </select>
+    </div>
+  </header>
+</div>
+
+<div class="read">
+<main data-lang="en" class="on" lang="en" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Everything below is about <a href="./">Just PURRfect</a>. If your question is not here,
+  write to us. A person reads every message.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Using the app</h2>
+<dl>
+  <dt>Holding a cat</dt>
+  <dd>Choose a cat on the shelf. In <em>Stroke</em>, run a finger along the cat
+      and it purrs: you hear the purr and feel it in your hand. Keep stroking
+      and the purr deepens. Stop, and the cat settles.</dd>
+
+  <dt>Leaving a cat beside you</dt>
+  <dd>In <em>Cat mode</em> the cat purrs by itself, as often or as seldom as
+      you choose. A timer stops it after the time you set.</dd>
+
+  <dt>Recording your own cat</dt>
+  <dd>Choose <em>Record your cat</em> on the shelf, in a quiet room, and hold
+      the phone close to your cat while it purrs. Give the recording your
+      cat's name and photo, and your cat joins the shelf. The recording stays
+      on your phone.</dd>
+
+  <dt>I cannot feel the purr</dt>
+  <dd>Check that vibration is turned on in the phone's own settings and that
+      the phone is not saving power. In <em>Options</em>,
+      <em>Vibration strength</em> makes the purr stronger or gentler, and
+      <em>Vibration timing</em> lines the vibration up with the sound on your
+      phone.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Purchases and advertising</h2>
+<dl>
+  <dt>I paid, and my purchase is missing</dt>
+  <dd><em>Options</em>, then <em>Restore purchases</em>. A purchase follows your
+      store account, so it is yours on every device signed in to that account,
+      at no further cost.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>The app itself</h2>
+<dl>
+  <dt>Does it work without internet?</dt>
+  <dd>Entirely. The whole game is on the device and nothing waits on a
+      network.</dd>
+
+  <dt>Changing the language</dt>
+  <dd><em>Options</em>, then <em>Language</em>. The game follows your device by
+      default.</dd>
+
+  <dt data-kit="haptics">Vibration that follows the music</dt>
+  <dd data-kit="haptics"><em>Options</em>, then <em>Feel the music</em>. The
+      phone vibrates in time with the drums, so the music can be felt with the
+      sound off. It works best after a short calibration, which you can run at
+      any time from <em>Vibration timing</em>.</dd>
+
+  <dt>My progress is gone</dt>
+  <dd>Progress is stored on the device and nowhere else, so deleting the app or
+      moving to a new phone leaves it behind. Write to us with what happened and
+      how far you had got.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Contact</h2>
+<p>
+  Anything at all (a fault, a level that felt unfair, a translation that reads
+  oddly) goes to <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, and a person reads it.
+</p>
+</section>
+</main>
+
+<main data-lang="fr" lang="fr" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Tout ce qui suit concerne <a href="./">Just PURRfect</a>. Si votre question n'est pas
+  ici, écrivez-nous. Chaque message est lu par une personne.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Utiliser l'application</h2>
+<dl>
+  <dt>Tenir un chat</dt>
+  <dd>Choisissez un chat sur l'étagère. Dans <em>Caresser</em>, passez un doigt
+      le long du chat et il ronronne : vous entendez le ronronnement et vous le
+      sentez dans votre main. Continuez à le caresser et le ronronnement
+      devient plus profond. Arrêtez, et le chat s'apaise.</dd>
+
+  <dt>Laisser un chat à côté de vous</dt>
+  <dd>Dans <em>Mode chat</em>, le chat ronronne tout seul, aussi souvent ou
+      aussi rarement que vous le choisissez. Une minuterie l'arrête après la
+      durée que vous avez réglée.</dd>
+
+  <dt>Enregistrer votre propre chat</dt>
+  <dd>Choisissez <em>Enregistrer votre chat</em> sur l'étagère, dans une pièce
+      calme, et tenez le téléphone près de votre chat pendant qu'il ronronne.
+      Donnez à l'enregistrement le nom et la photo de votre chat, et votre chat
+      rejoint l'étagère. L'enregistrement reste sur votre téléphone.</dd>
+
+  <dt>Je ne sens pas le ronronnement</dt>
+  <dd>Vérifiez que la vibration est activée dans les réglages du téléphone et
+      que le téléphone n'est pas en économie d'énergie. Dans <em>Options</em>,
+      <em>Intensité des vibrations</em> rend le ronronnement plus fort ou plus
+      doux, et <em>Calage de la vibration</em> aligne la vibration sur le son
+      de votre téléphone.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Achats et publicité</h2>
+<dl>
+  <dt>J'ai payé, et mon achat n'apparaît pas</dt>
+  <dd><em>Options</em>, puis <em>Restaurer les achats</em>. Un achat suit votre
+      compte de boutique : il est donc à vous sur chaque appareil connecté à ce
+      compte, sans frais supplémentaires.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>L'application elle-même</h2>
+<dl>
+  <dt>Fonctionne-t-elle sans Internet ?</dt>
+  <dd>Entièrement. Tout le jeu est sur l'appareil et rien n'attend le
+      réseau.</dd>
+
+  <dt>Changer de langue</dt>
+  <dd><em>Options</em>, puis <em>Langue</em>. Le jeu suit votre appareil par
+      défaut.</dd>
+
+  <dt data-kit="haptics">Une vibration qui suit la musique</dt>
+  <dd data-kit="haptics"><em>Options</em>, puis <em>Sentir la musique</em>. Le
+      téléphone vibre au rythme des tambours, pour que la musique se ressente même
+      avec le son coupé. Le résultat est meilleur après un court calibrage, que
+      vous pouvez lancer à tout moment depuis <em>Calage de la vibration</em>.</dd>
+
+  <dt>Ma progression a disparu</dt>
+  <dd>La progression est enregistrée sur l'appareil et nulle part ailleurs :
+      supprimer l'application ou changer de téléphone la laisse derrière.
+      Écrivez-nous en indiquant ce qui s'est passé et jusqu'où vous étiez
+      arrivé.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Contact</h2>
+<p>
+  Tout, absolument tout (un défaut, un niveau qui a semblé injuste, une traduction
+  qui sonne faux) s'envoie à <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, et une
+  personne le lit.
+</p>
+</section>
+</main>
+
+<main data-lang="es" lang="es" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Todo lo que sigue trata de <a href="./">Just PURRfect</a>. Si tu pregunta no está aquí,
+  escríbenos. Una persona lee cada mensaje.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Usar la aplicación</h2>
+<dl>
+  <dt>Tener un gato en la mano</dt>
+  <dd>Elige un gato del estante. En <em>Acariciar</em>, pasa un dedo por el gato
+      y ronronea: oyes el ronroneo y lo sientes en la mano. Sigue acariciándolo
+      y el ronroneo se hace más profundo. Para, y el gato se calma.</dd>
+
+  <dt>Dejar un gato a tu lado</dt>
+  <dd>En <em>Modo gato</em> el gato ronronea por sí solo, tan a menudo o tan
+      pocas veces como tú elijas. Un temporizador lo detiene pasado el tiempo
+      que fijes.</dd>
+
+  <dt>Grabar a tu propio gato</dt>
+  <dd>Elige <em>Graba a tu gato</em> en el estante, en una habitación
+      silenciosa, y mantén el teléfono cerca de tu gato mientras ronronea. Pon
+      a la grabación el nombre y la foto de tu gato, y tu gato pasa al estante.
+      La grabación se queda en tu teléfono.</dd>
+
+  <dt>No siento el ronroneo</dt>
+  <dd>Comprueba que la vibración está activada en los ajustes del propio
+      teléfono y que el teléfono no está en ahorro de energía. En
+      <em>Opciones</em>, <em>Intensidad de vibración</em> hace el ronroneo más
+      fuerte o más suave, y <em>Ajuste de la vibración</em> alinea la vibración
+      con el sonido en tu teléfono.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Compras y publicidad</h2>
+<dl>
+  <dt>Pagué, y mi compra no aparece</dt>
+  <dd><em>Opciones</em>, luego <em>Restaurar compras</em>. Una compra va ligada a
+      tu cuenta de la tienda, así que es tuya en cada dispositivo con la sesión
+      iniciada en esa cuenta, sin coste adicional.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>La aplicación</h2>
+<dl>
+  <dt>¿Funciona sin Internet?</dt>
+  <dd>Por completo. Todo el juego está en el dispositivo y nada espera a una
+      red.</dd>
+
+  <dt>Cambiar el idioma</dt>
+  <dd><em>Opciones</em>, luego <em>Idioma</em>. El juego sigue el de tu
+      dispositivo por defecto.</dd>
+
+  <dt data-kit="haptics">Vibración que sigue la música</dt>
+  <dd data-kit="haptics"><em>Opciones</em>, luego <em>Sentir la música</em>. El
+      teléfono vibra al compás de los tambores, para que la música se pueda sentir
+      con el sonido apagado. Funciona mejor tras una breve calibración, que puedes
+      hacer en cualquier momento desde <em>Ajuste de la vibración</em>.</dd>
+
+  <dt>Mi progreso ha desaparecido</dt>
+  <dd>El progreso se guarda en el dispositivo y en ningún otro sitio, así que
+      borrar la aplicación o cambiar de teléfono lo deja atrás. Escríbenos
+      contando qué pasó y hasta dónde habías llegado.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Contacto</h2>
+<p>
+  Cualquier cosa (un error, un nivel que pareció injusto, una traducción que suena
+  rara) va a <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, y una persona la lee.
+</p>
+</section>
+</main>
+
+<main data-lang="de" lang="de" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Alles Folgende betrifft <a href="./">Just PURRfect</a>. Steht Ihre Frage nicht dabei,
+  schreiben Sie uns. Jede Nachricht wird von einem Menschen gelesen.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Die App verwenden</h2>
+<dl>
+  <dt>Eine Katze in der Hand</dt>
+  <dd>Wählen Sie eine Katze im Regal. Fahren Sie in <em>Streicheln</em> mit
+      einem Finger über die Katze, und sie schnurrt: Sie hören das Schnurren
+      und spüren es in der Hand. Streicheln Sie weiter, und das Schnurren wird
+      tiefer. Hören Sie auf, und die Katze kommt zur Ruhe.</dd>
+
+  <dt>Eine Katze neben sich lassen</dt>
+  <dd>Im <em>Katzenmodus</em> schnurrt die Katze von selbst, so oft oder so
+      selten, wie Sie es wählen. Ein Timer beendet es nach der Zeit, die Sie
+      einstellen.</dd>
+
+  <dt>Die eigene Katze aufnehmen</dt>
+  <dd>Wählen Sie im Regal <em>Deine Katze aufnehmen</em>, in einem ruhigen
+      Raum, und halten Sie das Telefon nah an Ihre Katze, während sie schnurrt.
+      Geben Sie der Aufnahme den Namen und das Foto Ihrer Katze, und Ihre Katze
+      kommt ins Regal. Die Aufnahme bleibt auf Ihrem Telefon.</dd>
+
+  <dt>Ich spüre das Schnurren nicht</dt>
+  <dd>Prüfen Sie, ob die Vibration in den Einstellungen des Telefons
+      eingeschaltet ist und das Telefon nicht im Energiesparmodus ist. In
+      <em>Optionen</em> macht <em>Vibrationsstärke</em> das Schnurren kräftiger
+      oder sanfter, und <em>Vibrationstiming</em> bringt die Vibration auf
+      Ihrem Telefon mit dem Klang in Einklang.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Käufe und Werbung</h2>
+<dl>
+  <dt>Ich habe bezahlt, und mein Kauf fehlt</dt>
+  <dd><em>Optionen</em>, dann <em>Käufe wiederherstellen</em>. Ein Kauf ist an Ihr
+      Store-Konto gebunden, er gehört Ihnen also auf jedem Gerät, das mit diesem
+      Konto angemeldet ist, ohne weitere Kosten.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>Die App selbst</h2>
+<dl>
+  <dt>Funktioniert sie ohne Internet?</dt>
+  <dd>Vollständig. Das ganze Spiel ist auf dem Gerät, und nichts wartet auf ein
+      Netz.</dd>
+
+  <dt>Die Sprache wechseln</dt>
+  <dd><em>Optionen</em>, dann <em>Sprache</em>. Das Spiel folgt standardmäßig
+      Ihrem Gerät.</dd>
+
+  <dt data-kit="haptics">Vibration, die der Musik folgt</dt>
+  <dd data-kit="haptics"><em>Optionen</em>, dann <em>Die Musik spüren</em>. Das
+      Telefon vibriert im Takt der Trommeln, sodass sich die Musik auch ohne Ton
+      spüren lässt. Am besten funktioniert das nach einer kurzen Kalibrierung, die
+      Sie jederzeit unter <em>Vibrationstiming</em> starten können.</dd>
+
+  <dt>Mein Fortschritt ist weg</dt>
+  <dd>Der Fortschritt wird auf dem Gerät gespeichert und nirgendwo sonst; die
+      App zu löschen oder auf ein neues Telefon zu wechseln lässt ihn zurück.
+      Schreiben Sie uns, was passiert ist und wie weit Sie gekommen waren.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Kontakt</h2>
+<p>
+  Alles (ein Fehler, ein Level, das unfair wirkte, eine Übersetzung, die seltsam
+  klingt) geht an <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, und ein Mensch liest
+  es.
+</p>
+</section>
+</main>
+
+<main data-lang="it" lang="it" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Tutto ciò che segue riguarda <a href="./">Just PURRfect</a>. Se la tua domanda non è
+  qui, scrivici. Ogni messaggio è letto da una persona.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Usare l'app</h2>
+<dl>
+  <dt>Tenere un gatto in mano</dt>
+  <dd>Scegli un gatto sulla mensola. In <em>Accarezza</em>, fai scorrere un dito
+      sul gatto e lui fa le fusa: le senti con le orecchie e nella mano.
+      Continua ad accarezzarlo e le fusa si fanno più profonde. Smetti, e il
+      gatto si calma.</dd>
+
+  <dt>Lasciare un gatto accanto a te</dt>
+  <dd>In <em>Modalità gatto</em> il gatto fa le fusa da solo, spesso o di rado
+      quanto scegli tu. Un timer lo ferma dopo il tempo che imposti.</dd>
+
+  <dt>Registrare il tuo gatto</dt>
+  <dd>Scegli <em>Registra il tuo gatto</em> sulla mensola, in una stanza
+      silenziosa, e tieni il telefono vicino al tuo gatto mentre fa le fusa.
+      Dai alla registrazione il nome e la foto del tuo gatto, e il tuo gatto
+      arriva sulla mensola. La registrazione resta sul tuo telefono.</dd>
+
+  <dt>Non sento le fusa nella mano</dt>
+  <dd>Controlla che la vibrazione sia attiva nelle impostazioni del telefono e
+      che il telefono non sia in risparmio energetico. In <em>Opzioni</em>,
+      <em>Intensità della vibrazione</em> rende le fusa più forti o più
+      delicate, e <em>Tempo della vibrazione</em> allinea la vibrazione al
+      suono sul tuo telefono.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Acquisti e pubblicità</h2>
+<dl>
+  <dt>Ho pagato, e il mio acquisto non c'è</dt>
+  <dd><em>Opzioni</em>, poi <em>Ripristina gli acquisti</em>. Un acquisto segue il
+      tuo account dello store, quindi è tuo su ogni dispositivo collegato a
+      quell'account, senza altri costi.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>L'app</h2>
+<dl>
+  <dt>Funziona senza Internet?</dt>
+  <dd>Del tutto. L'intero gioco è sul dispositivo e nulla aspetta una rete.</dd>
+
+  <dt>Cambiare lingua</dt>
+  <dd><em>Opzioni</em>, poi <em>Lingua</em>. Il gioco segue il dispositivo per
+      impostazione predefinita.</dd>
+
+  <dt data-kit="haptics">La vibrazione che segue la musica</dt>
+  <dd data-kit="haptics"><em>Opzioni</em>, poi <em>Senti la musica</em>. Il
+      telefono vibra a tempo con i tamburi, così la musica si può percepire anche
+      con l'audio spento. Funziona meglio dopo una breve calibrazione, che puoi
+      avviare in qualsiasi momento da <em>Tempo della vibrazione</em>.</dd>
+
+  <dt>I miei progressi sono spariti</dt>
+  <dd>I progressi sono salvati sul dispositivo e da nessun'altra parte, quindi
+      cancellare l'app o passare a un nuovo telefono li lascia indietro.
+      Scrivici cosa è successo e fin dove eri arrivato.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Contatti</h2>
+<p>
+  Qualsiasi cosa (un errore, un livello che è sembrato ingiusto, una traduzione che
+  suona strana) va a <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, e una persona la
+  legge.
+</p>
+</section>
+</main>
+
+<main data-lang="pl" lang="pl" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Wszystko poniżej dotyczy gry <a href="./">Just PURRfect</a>. Jeśli nie ma tu Twojego
+  pytania, napisz do nas. Każdą wiadomość czyta człowiek.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Korzystanie z aplikacji</h2>
+<dl>
+  <dt>Kot w dłoni</dt>
+  <dd>Wybierz kota z półki. W trybie <em>Głaskanie</em> przesuwaj palcem po
+      kocie, a zacznie mruczeć: słyszysz mruczenie i czujesz je w dłoni.
+      Głaszcz dalej, a mruczenie stanie się głębsze. Przestań, a kot się
+      uspokoi.</dd>
+
+  <dt>Kot obok Ciebie</dt>
+  <dd>W trybie <em>Tryb kota</em> kot mruczy sam, tak często albo tak rzadko,
+      jak wybierzesz. Minutnik zatrzymuje go po czasie, który ustawisz.</dd>
+
+  <dt>Nagrywanie własnego kota</dt>
+  <dd>Wybierz na półce <em>Nagraj swojego kota</em>, w cichym pomieszczeniu, i
+      trzymaj telefon blisko kota, gdy mruczy. Nadaj nagraniu imię i zdjęcie
+      swojego kota, a Twój kot trafi na półkę. Nagranie zostaje na Twoim
+      telefonie.</dd>
+
+  <dt>Nie czuję mruczenia</dt>
+  <dd>Sprawdź, czy wibracje są włączone w ustawieniach telefonu i czy telefon
+      nie oszczędza energii. W menu <em>Opcje</em> ustawienie
+      <em>Siła wibracji</em> sprawia, że mruczenie jest mocniejsze lub
+      łagodniejsze, a <em>Czas wibracji</em> zgrywa wibrację z dźwiękiem na
+      Twoim telefonie.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Zakupy i reklamy</h2>
+<dl>
+  <dt>Zapłaciłem, a mojego zakupu nie ma</dt>
+  <dd><em>Opcje</em>, potem <em>Przywróć zakupy</em>. Zakup jest przypisany do
+      Twojego konta w sklepie, więc jest Twój na każdym urządzeniu zalogowanym do
+      tego konta, bez dodatkowych kosztów.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>Sama aplikacja</h2>
+<dl>
+  <dt>Czy działa bez internetu?</dt>
+  <dd>W całości. Cała gra jest na urządzeniu i nic nie czeka na sieć.</dd>
+
+  <dt>Zmiana języka</dt>
+  <dd><em>Opcje</em>, potem <em>Język</em>. Gra domyślnie podąża za
+      urządzeniem.</dd>
+
+  <dt data-kit="haptics">Wibracje w rytm muzyki</dt>
+  <dd data-kit="haptics"><em>Opcje</em>, potem <em>Poczuj muzykę</em>. Telefon
+      wibruje w rytm bębnów, więc muzykę można poczuć przy wyłączonym dźwięku.
+      Działa to najlepiej po krótkiej kalibracji, którą możesz uruchomić w
+      dowolnej chwili na ekranie <em>Czas wibracji</em>.</dd>
+
+  <dt>Moje postępy zniknęły</dt>
+  <dd>Postępy są zapisane na urządzeniu i nigdzie indziej, więc usunięcie
+      aplikacji albo zmiana telefonu zostawia je za sobą. Napisz do nas, co się
+      stało i jak daleko byłeś.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Kontakt</h2>
+<p>
+  Cokolwiek (błąd, poziom, który wydał się nieuczciwy, tłumaczenie, które brzmi
+  dziwnie) trafia na adres <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, a czyta to
+  człowiek.
+</p>
+</section>
+</main>
+
+<main data-lang="pt" lang="pt" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Tudo o que segue é sobre <a href="./">Just PURRfect</a>. Se a sua pergunta não está
+  aqui, escreva para nós. Uma pessoa lê cada mensagem.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Usar o aplicativo</h2>
+<dl>
+  <dt>Segurar um gato</dt>
+  <dd>Escolha um gato na prateleira. Em <em>Fazer carinho</em>, passe o dedo
+      pelo gato e ele ronrona: você ouve o ronrom e o sente na mão. Continue
+      fazendo carinho e o ronrom fica mais fundo. Pare, e o gato sossega.</dd>
+
+  <dt>Deixar um gato ao seu lado</dt>
+  <dd>No <em>Modo gato</em>, o gato ronrona sozinho, com a frequência que você
+      escolher. Um temporizador o faz parar depois do tempo que você
+      definir.</dd>
+
+  <dt>Gravar o seu próprio gato</dt>
+  <dd>Escolha <em>Gravar seu gato</em> na prateleira, em um ambiente
+      silencioso, e segure o celular perto do seu gato enquanto ele ronrona.
+      Dê à gravação o nome e a foto do seu gato, e ele passa a fazer parte da
+      prateleira. A gravação fica no seu celular.</dd>
+
+  <dt>Não consigo sentir o ronrom</dt>
+  <dd>Verifique se a vibração está ativada nas configurações do próprio
+      celular e se o celular não está economizando bateria. Em
+      <em>Opções</em>, <em>Intensidade da vibração</em> deixa o ronrom mais
+      forte ou mais suave, e <em>Tempo da vibração</em> alinha a vibração com
+      o som no seu celular.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Compras e publicidade</h2>
+<dl>
+  <dt>Paguei, e a minha compra não aparece</dt>
+  <dd><em>Opções</em>, depois <em>Restaurar compras</em>. Uma compra acompanha a
+      sua conta da loja, então é sua em todo aparelho conectado a essa conta, sem
+      custo adicional.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>O aplicativo</h2>
+<dl>
+  <dt>Funciona sem internet?</dt>
+  <dd>Inteiramente. O jogo todo está no aparelho e nada espera por uma
+      rede.</dd>
+
+  <dt>Mudar o idioma</dt>
+  <dd><em>Opções</em>, depois <em>Idioma</em>. O jogo segue o aparelho por
+      padrão.</dd>
+
+  <dt data-kit="haptics">Vibração que acompanha a música</dt>
+  <dd data-kit="haptics"><em>Opções</em>, depois <em>Sentir a música</em>. O
+      telefone vibra no ritmo dos tambores, para que a música possa ser sentida
+      com o som desligado. Funciona melhor depois de uma calibração curta, que
+      você pode fazer quando quiser em <em>Tempo da vibração</em>.</dd>
+
+  <dt>Meu progresso sumiu</dt>
+  <dd>O progresso fica guardado no aparelho e em nenhum outro lugar, então
+      apagar o aplicativo ou trocar de telefone o deixa para trás. Escreva para
+      nós contando o que aconteceu e até onde você tinha chegado.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Contato</h2>
+<p>
+  Qualquer coisa (um erro, um nível que pareceu injusto, uma tradução que soa
+  estranha) vai para <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, e uma pessoa lê.
+</p>
+</section>
+</main>
+
+<main data-lang="tr" lang="tr" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Aşağıdakilerin tümü <a href="./">Just PURRfect</a> hakkındadır. Sorunuz burada yoksa
+  bize yazın. Her mesajı bir insan okur.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Uygulamayı kullanmak</h2>
+<dl>
+  <dt>Bir kediyi elinizde tutmak</dt>
+  <dd>Raftan bir kedi seçin. <em>Okşama</em> seçiliyken parmağınızı kedinin
+      üzerinde gezdirin, kedi mırlar: mırıltıyı duyar ve elinizde
+      hissedersiniz. Okşamaya devam ettikçe mırıltı derinleşir. Durduğunuzda
+      kedi sakinleşir.</dd>
+
+  <dt>Bir kediyi yanınızda bırakmak</dt>
+  <dd><em>Kedi modu</em> seçiliyken kedi kendi kendine, sizin seçtiğiniz
+      sıklıkta mırlar. Bir zamanlayıcı, belirlediğiniz süre dolunca onu
+      durdurur.</dd>
+
+  <dt>Kendi kedinizi kaydetmek</dt>
+  <dd>Sessiz bir odada, rafta <em>Kedinizi kaydedin</em> seçeneğine dokunun ve
+      kediniz mırlarken telefonu ona yakın tutun. Kayda kedinizin adını ve
+      fotoğrafını verin; kediniz rafta yerini alır. Kayıt telefonunuzda
+      kalır.</dd>
+
+  <dt>Mırıltıyı hissedemiyorum</dt>
+  <dd>Telefonun kendi ayarlarında titreşimin açık olduğunu ve telefonun güç
+      tasarrufu yapmadığını kontrol edin. <em>Seçenekler</em> ekranında
+      <em>Titreşim şiddeti</em> mırıltıyı güçlendirir ya da yumuşatır,
+      <em>Titreşim zamanlaması</em> ise titreşimi telefonunuzdaki sesle
+      eşzamanlı hale getirir.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Satın almalar ve reklam</h2>
+<dl>
+  <dt>Ödedim, satın aldığım şey görünmüyor</dt>
+  <dd><em>Seçenekler</em>, sonra <em>Satın alımları geri yükle</em>. Bir satın alma
+      mağaza hesabınıza bağlıdır; bu yüzden o hesapla oturum açılmış her cihazda,
+      ek ücret olmadan sizindir.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>Uygulamanın kendisi</h2>
+<dl>
+  <dt>İnternetsiz çalışır mı?</dt>
+  <dd>Tamamen. Oyunun tümü cihazdadır ve hiçbir şey ağ beklemez.</dd>
+
+  <dt>Dili değiştirmek</dt>
+  <dd><em>Seçenekler</em>, sonra <em>Dil</em>. Oyun varsayılan olarak cihazınızın
+      dilini kullanır.</dd>
+
+  <dt data-kit="haptics">Müziğe uyan titreşim</dt>
+  <dd data-kit="haptics"><em>Seçenekler</em>, sonra <em>Müziği hisset</em>.
+      Telefon davulların ritmine uyarak titreşir; böylece müzik ses kapalıyken de
+      hissedilebilir. En iyi sonucu kısa bir kalibrasyondan sonra verir; bu
+      kalibrasyonu istediğiniz zaman <em>Titreşim zamanlaması</em> ekranından
+      başlatabilirsiniz.</dd>
+
+  <dt>İlerlemem kayboldu</dt>
+  <dd>İlerleme yalnızca cihazda saklanır, başka hiçbir yerde saklanmaz; bu yüzden
+      uygulamayı silmek ya da yeni bir telefona geçmek onu geride bırakır. Ne
+      olduğunu ve nereye kadar geldiğinizi bize yazın.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>İletişim</h2>
+<p>
+  Her şey (bir hata, haksız gelen bir bölüm, tuhaf okunan bir çeviri)
+  <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a> adresine gider ve onu bir insan okur.
+</p>
+</section>
+</main>
+
+<main data-lang="id" lang="id" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Semua di bawah ini tentang <a href="./">Just PURRfect</a>. Jika pertanyaan Anda tidak ada
+  di sini, tulis kepada kami. Setiap pesan dibaca oleh manusia.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Menggunakan aplikasi</h2>
+<dl>
+  <dt>Memegang kucing</dt>
+  <dd>Pilih seekor kucing di rak. Dalam <em>Elus</em>, gerakkan jari di
+      sepanjang tubuh kucing dan ia mendengkur: Anda mendengar dengkurannya
+      dan merasakannya di tangan. Teruslah mengelus dan dengkurannya makin
+      dalam. Berhentilah, dan kucing menjadi tenang.</dd>
+
+  <dt>Membiarkan kucing di samping Anda</dt>
+  <dd>Dalam <em>Mode Kucing</em>, kucing mendengkur sendiri, sesering atau
+      sejarang yang Anda pilih. Pengatur waktu menghentikannya setelah waktu
+      yang Anda tetapkan.</dd>
+
+  <dt>Merekam kucing Anda sendiri</dt>
+  <dd>Pilih <em>Rekam kucing Anda</em> di rak, di ruangan yang tenang, dan
+      pegang ponsel dekat kucing Anda saat ia mendengkur. Beri rekaman itu
+      nama dan foto kucing Anda, dan kucing Anda ikut berada di rak. Rekaman
+      tetap tersimpan di ponsel Anda.</dd>
+
+  <dt>Saya tidak bisa merasakan dengkurannya</dt>
+  <dd>Periksa apakah getaran sudah dinyalakan di pengaturan ponsel itu sendiri
+      dan ponsel tidak sedang menghemat daya. Di <em>Opsi</em>,
+      <em>Kekuatan getaran</em> membuat dengkuran lebih kuat atau lebih
+      lembut, dan <em>Waktu getaran</em> menyelaraskan getaran dengan suara
+      di ponsel Anda.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Pembelian dan iklan</h2>
+<dl>
+  <dt>Saya sudah membayar, dan pembelian saya tidak ada</dt>
+  <dd><em>Opsi</em>, lalu <em>Pulihkan pembelian</em>. Pembelian mengikuti akun
+      toko Anda, jadi pembelian itu milik Anda di setiap perangkat yang masuk
+      dengan akun tersebut, tanpa biaya tambahan.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>Aplikasinya sendiri</h2>
+<dl>
+  <dt>Apakah bisa tanpa internet?</dt>
+  <dd>Sepenuhnya. Seluruh game ada di perangkat dan tidak ada yang menunggu
+      jaringan.</dd>
+
+  <dt>Mengganti bahasa</dt>
+  <dd><em>Opsi</em>, lalu <em>Bahasa</em>. Game mengikuti bahasa perangkat Anda
+      secara bawaan.</dd>
+
+  <dt data-kit="haptics">Getaran yang mengikuti musik</dt>
+  <dd data-kit="haptics"><em>Opsi</em>, lalu <em>Rasakan musiknya</em>. Ponsel
+      bergetar seirama dengan drum, sehingga musik bisa dirasakan saat suara
+      dimatikan. Hasilnya paling baik setelah kalibrasi singkat, yang bisa Anda
+      jalankan kapan saja dari <em>Waktu getaran</em>.</dd>
+
+  <dt>Kemajuan saya hilang</dt>
+  <dd>Kemajuan disimpan di perangkat dan tidak di tempat lain, jadi menghapus
+      aplikasi atau pindah ke ponsel baru meninggalkannya. Tulis kepada kami apa
+      yang terjadi dan sejauh mana Anda sudah sampai.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Kontak</h2>
+<p>
+  Apa saja (kesalahan, level yang terasa tidak adil, terjemahan yang terasa
+  janggal) kirim ke <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, dan seorang manusia
+  membacanya.
+</p>
+</section>
+</main>
+
+<main data-lang="ja" lang="ja" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  以下はすべて、<a href="./">Just PURRfect</a> についてです。
+  お探しの質問がなければ、ぜひお書きください。
+  すべてのメッセージを人が読んでいます。
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>アプリの使い方</h2>
+<dl>
+  <dt>猫を手にする</dt>
+  <dd>棚から猫を選びます。「<em>なでる</em>」では、猫の上で指を動かすと
+      猫がゴロゴロいいます。ゴロゴロが聞こえ、手にも伝わります。
+      なで続けると、ゴロゴロが深くなります。やめると、猫は落ち着きます。</dd>
+
+  <dt>猫をそばに置いておく</dt>
+  <dd>「<em>猫モード</em>」では、猫がひとりでにゴロゴロいいます。
+      その頻度は多めにも少なめにも選べます。
+      設定した時間がたつと、タイマーが止めます。</dd>
+
+  <dt>自分の猫を録音する</dt>
+  <dd>静かな部屋で、棚の「<em>自分の猫を録音</em>」を選び、
+      猫がゴロゴロいっている間、スマートフォンを猫の近くに持ってください。
+      録音に猫の名前と写真を付けると、あなたの猫が棚に加わります。
+      録音はスマートフォンの中に残ります。</dd>
+
+  <dt>ゴロゴロが手に伝わらない</dt>
+  <dd>スマートフォン本体の設定で振動がオンになっていること、
+      省電力の状態になっていないことを確かめてください。
+      「<em>設定</em>」の「<em>振動の強さ</em>」でゴロゴロを強くしたり
+      弱くしたりでき、「<em>振動のタイミング</em>」でお使いの
+      スマートフォンの音に振動を合わせられます。</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>購入と広告</h2>
+<dl>
+  <dt>支払ったのに、購入したものが見当たりません</dt>
+  <dd>「<em>設定</em>」から「<em>購入を復元</em>」を選んでください。
+      購入はストアのアカウントに結び付いているため、
+      そのアカウントでサインインしたすべての端末で有効になり、
+      追加の費用はかかりません。</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>アプリそのもの</h2>
+<dl>
+  <dt>インターネットなしで遊べますか</dt>
+  <dd>完全に遊べます。ゲーム全体が端末に入っており、
+      ネットワークを待つものはありません。</dd>
+
+  <dt>言語を変えるには</dt>
+  <dd>「<em>設定</em>」から「<em>言語</em>」へ。
+      初期設定では端末の言語に従います。</dd>
+
+  <dt data-kit="haptics">音楽に合わせた振動</dt>
+  <dd data-kit="haptics">「<em>設定</em>」から「<em>音楽を感じる</em>」へ。
+      端末がドラムに合わせて振動するので、音を消していても音楽を感じられます。
+      短い調整を済ませると最もよく働きます。
+      調整は「<em>振動のタイミング</em>」からいつでも行えます。</dd>
+
+  <dt>進行状況が消えました</dt>
+  <dd>進行状況は端末にのみ保存されるため、
+      アプリを削除したり新しい電話に移ったりすると残りません。
+      何が起きたか、どこまで進んでいたかをお書きください。</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>連絡先</h2>
+<p>
+  不具合、不公平に感じたレベル、おかしな翻訳など、何でも
+  <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>
+  へお送りください。人が読みます。
+</p>
+</section>
+</main>
+
+<main data-lang="ko" lang="ko" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  아래 내용은 모두 <a href="./">Just PURRfect</a>에 관한 것입니다. 궁금한 점이 여기에
+  없다면 저희에게 써 주세요. 모든 메시지는 사람이 읽습니다.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>앱 사용하기</h2>
+<dl>
+  <dt>고양이 안아 보기</dt>
+  <dd>선반에서 고양이를 고르세요. <em>쓰다듬기</em>에서 손가락으로 고양이를
+      쓸어 주면 고양이가 골골거립니다. 골골송이 들리고 손으로도 느껴집니다.
+      계속 쓰다듬으면 골골송이 깊어집니다. 멈추면 고양이가
+      차분해집니다.</dd>
+
+  <dt>고양이를 곁에 두기</dt>
+  <dd><em>고양이 모드</em>에서는 고양이가 스스로 골골거리며, 얼마나 자주
+      골골거릴지는 직접 정할 수 있습니다. 설정한 시간이 지나면 타이머가
+      멈춥니다.</dd>
+
+  <dt>내 고양이 녹음하기</dt>
+  <dd>조용한 방에서 선반의 <em>내 고양이 녹음하기</em>를 선택하고, 고양이가
+      골골거리는 동안 휴대폰을 고양이 가까이에 대 주세요. 녹음에 고양이의
+      이름과 사진을 붙이면 내 고양이가 선반에 올라옵니다. 녹음은 휴대폰에만
+      남습니다.</dd>
+
+  <dt>골골송이 느껴지지 않아요</dt>
+  <dd>휴대폰 자체 설정에서 진동이 켜져 있는지, 휴대폰이 절전 상태가 아닌지
+      확인하세요. <em>설정</em>의 <em>진동 세기</em>로 골골송을 더 세게 또는
+      더 부드럽게 할 수 있고, <em>진동 타이밍</em>은 진동을 휴대폰의 소리에
+      맞춰 줍니다.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>구매와 광고</h2>
+<dl>
+  <dt>결제했는데 구매한 것이 보이지 않아요</dt>
+  <dd><em>설정</em>에서 <em>구매 복원</em>을 누르세요. 구매는 스토어 계정을
+      따라가므로, 그 계정으로 로그인한 모든 기기에서 추가 비용 없이 그대로
+      적용됩니다.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>앱 자체</h2>
+<dl>
+  <dt>인터넷 없이 되나요?</dt>
+  <dd>완전히 됩니다. 게임 전체가 기기 안에 있고 네트워크를 기다리는 것은
+      없습니다.</dd>
+
+  <dt>언어 바꾸기</dt>
+  <dd><em>설정</em>에서 <em>언어</em>로 가세요. 게임은 기본적으로 기기의 언어를
+      따릅니다.</dd>
+
+  <dt data-kit="haptics">음악을 따라가는 진동</dt>
+  <dd data-kit="haptics"><em>설정</em>에서 <em>음악 느끼기</em>로 가세요. 휴대폰이
+      드럼에 맞춰 진동하므로 소리를 꺼도 음악을 느낄 수 있습니다. 짧은 보정을
+      거치면 가장 잘 작동하며, 보정은 <em>진동 타이밍</em>에서 언제든 실행할 수
+      있습니다.</dd>
+
+  <dt>진행 상황이 사라졌어요</dt>
+  <dd>진행 상황은 기기에만 저장되므로 앱을 삭제하거나 새 휴대폰으로 옮기면
+      남지 않습니다. 무슨 일이 있었는지, 어디까지 갔는지 저희에게 써
+      주세요.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>연락처</h2>
+<p>
+  버그, 불공평하게 느껴진 레벨, 어색하게 읽히는 번역 등 무엇이든
+  이메일(<a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>)로 보내 주세요. 사람이 읽습니다.
+</p>
+</section>
+</main>
+
+<main data-lang="hi" lang="hi" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  नीचे लिखा सब कुछ <a href="./">Just PURRfect</a> के बारे में है। अगर आपका सवाल यहाँ नहीं
+  है, तो हमें लिखिए। हर संदेश एक इंसान पढ़ता है।
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>ऐप का उपयोग</h2>
+<dl>
+  <dt>बिल्ली को हाथ में लेना</dt>
+  <dd>शेल्फ़ से एक बिल्ली चुनें। <em>सहलाएँ</em> में बिल्ली पर उँगली फेरें और
+      वह घुरघुराती है: आप घुरघुराहट सुनते हैं और उसे अपने हाथ में महसूस करते
+      हैं। सहलाते रहें और घुरघुराहट गहरी होती जाती है। रुक जाएँ, और बिल्ली
+      शांत हो जाती है।</dd>
+
+  <dt>बिल्ली को अपने पास छोड़ना</dt>
+  <dd><em>बिल्ली मोड</em> में बिल्ली अपने आप घुरघुराती है, उतनी बार या उतनी
+      कम बार जितना आप चुनें। आपके तय किए समय के बाद टाइमर उसे रोक देता
+      है।</dd>
+
+  <dt>अपनी बिल्ली को रिकॉर्ड करना</dt>
+  <dd>किसी शांत कमरे में, शेल्फ़ पर <em>अपनी बिल्ली रिकॉर्ड करें</em> चुनें,
+      और जब आपकी बिल्ली घुरघुरा रही हो तब फ़ोन को उसके पास रखें। रिकॉर्डिंग
+      को अपनी बिल्ली का नाम और फ़ोटो दें, और आपकी बिल्ली शेल्फ़ पर आ जाती
+      है। रिकॉर्डिंग आपके फ़ोन पर ही रहती है।</dd>
+
+  <dt>मुझे घुरघुराहट महसूस नहीं होती</dt>
+  <dd>जाँचें कि फ़ोन की अपनी सेटिंग में कंपन चालू है और फ़ोन बैटरी नहीं बचा
+      रहा है। <em>विकल्प</em> में, <em>कंपन की तीव्रता</em> घुरघुराहट को तेज़
+      या हल्का करती है, और <em>कंपन का समय</em> कंपन को आपके फ़ोन की आवाज़ से
+      मिला देता है।</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>खरीद और विज्ञापन</h2>
+<dl>
+  <dt>मैंने भुगतान किया, और मेरी खरीद नहीं दिख रही</dt>
+  <dd><em>विकल्प</em>, फिर <em>खरीदें बहाल करें</em>। खरीद आपके स्टोर खाते के साथ
+      चलती है, इसलिए उस खाते से साइन-इन हर डिवाइस पर वह आपकी है, बिना किसी अतिरिक्त
+      कीमत के।</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>ऐप के बारे में</h2>
+<dl>
+  <dt>क्या यह बिना इंटरनेट के चलता है?</dt>
+  <dd>पूरी तरह। पूरा खेल डिवाइस पर है और कुछ भी नेटवर्क का इंतज़ार नहीं करता।</dd>
+
+  <dt>भाषा बदलना</dt>
+  <dd><em>विकल्प</em>, फिर <em>भाषा</em>। खेल डिफ़ॉल्ट रूप से आपके डिवाइस की भाषा
+      अपनाता है।</dd>
+
+  <dt data-kit="haptics">संगीत के साथ चलने वाला कंपन</dt>
+  <dd data-kit="haptics"><em>विकल्प</em>, फिर <em>संगीत महसूस करें</em>। फ़ोन ड्रम
+      की ताल पर कंपन करता है, ताकि आवाज़ बंद होने पर भी संगीत महसूस किया जा सके। यह
+      एक छोटे कैलिब्रेशन के बाद सबसे अच्छा काम करता है, जिसे आप कभी भी
+      <em>कंपन का समय</em> से चला सकते हैं।</dd>
+
+  <dt>मेरी प्रगति चली गई</dt>
+  <dd>प्रगति डिवाइस पर सहेजी जाती है और कहीं और नहीं, इसलिए ऐप हटाने या नए फ़ोन
+      पर जाने से वह पीछे छूट जाती है। हमें लिखिए कि क्या हुआ और आप कहाँ तक पहुँचे
+      थे।</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>संपर्क</h2>
+<p>
+  कुछ भी (कोई गड़बड़ी, कोई स्तर जो अनुचित लगा, कोई अनुवाद जो अटपटा पढ़ा गया)
+  <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a> पर भेजिए, और एक इंसान उसे पढ़ता है।
+</p>
+</section>
+</main>
+
+<main data-lang="zh" lang="zh" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  以下所有内容均关于 <a href="./">Just PURRfect</a>。如果这里没有您的问题，请写信给我们。每一条消息都有专人阅读。
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>使用应用</h2>
+<dl>
+  <dt>把猫捧在手里</dt>
+  <dd>在架子上选一只猫。在<em>抚摸</em>中，用手指顺着猫划过，它就会打呼噜：您能听到呼噜声，也能在手中感受到它。继续抚摸，呼噜声会变得更深沉。停下来，猫就会安静下来。</dd>
+
+  <dt>让猫待在您身边</dt>
+  <dd>在<em>猫咪模式</em>中，猫会自己打呼噜，频繁还是稀少由您选择。到了您设定的时间，定时器会让它停下。</dd>
+
+  <dt>录下您自己的猫</dt>
+  <dd>在安静的房间里，选择架子上的<em>录下你的猫</em>，并在猫打呼噜时把手机靠近它。为录音配上您的猫的名字和照片，您的猫就会加入架子。录音只保留在您的手机上。</dd>
+
+  <dt>我感受不到呼噜声</dt>
+  <dd>请检查手机自身的设置中是否已开启震动，以及手机是否处于省电模式。在<em>选项</em>中，<em>震动强度</em>可以让呼噜声更强或更柔和，<em>震动时机</em>可以让震动与您手机上的声音对齐。</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>购买与广告</h2>
+<dl>
+  <dt>我付了款，但我的购买内容不见了</dt>
+  <dd><em>选项</em>，然后是<em>恢复购买</em>。购买内容跟随您的商店帐户，因此在登录该帐户的每台设备上都属于您，无需额外付费。</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>应用程序本身</h2>
+<dl>
+  <dt>没有互联网能运行吗？</dt>
+  <dd>完全可以。整个游戏都在设备上，没有任何内容需要等待网络。</dd>
+
+  <dt>更改语言</dt>
+  <dd><em>选项</em>，然后是<em>语言</em>。游戏默认跟随您的设备语言。</dd>
+
+  <dt data-kit="haptics">跟随音乐的震动</dt>
+  <dd data-kit="haptics"><em>选项</em>，然后是<em>感受音乐</em>。手机会随着鼓点震动，因此在关闭声音的情况下也能感受到音乐。在进行短暂的校准后效果最佳，您可以随时从<em>震动时机</em>运行校准。</dd>
+
+  <dt>我的进度消失了</dt>
+  <dd>进度仅存储在设备上，没有其他地方，因此删除应用程序或更换新手机会使其丢失。请写信告诉我们发生了什么以及您玩到了哪里。</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>联系方式</h2>
+<p>
+  任何问题（故障、感觉不公平的关卡、读起来很奇怪的翻译）都可以发送至 <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>，会有专人阅读。
+</p>
+</section>
+</main>
+
+<main data-lang="ru" lang="ru" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Всё, что написано ниже, относится к <a href="./">Just PURRfect</a>. Если вашего вопроса здесь нет,
+  напишите нам. Каждое сообщение читает человек.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Как пользоваться приложением</h2>
+<dl>
+  <dt>Кошка в руках</dt>
+  <dd>Выберите кошку на полке. В режиме <em>Гладить</em> проведите пальцем по
+      кошке, и она замурлычет: вы слышите мурлыканье и чувствуете его в руке.
+      Продолжайте гладить, и мурлыканье станет глубже. Остановитесь, и кошка
+      успокоится.</dd>
+
+  <dt>Кошка рядом с вами</dt>
+  <dd>В режиме <em>Режим кошки</em> кошка мурлычет сама, так часто или так
+      редко, как вы выберете. Таймер остановит её через заданное вами
+      время.</dd>
+
+  <dt>Запись своей кошки</dt>
+  <dd>Выберите на полке <em>Записать свою кошку</em>, находясь в тихой
+      комнате, и держите телефон близко к кошке, пока она мурлычет. Дайте
+      записи имя и фото своей кошки, и ваша кошка появится на полке. Запись
+      остаётся на вашем телефоне.</dd>
+
+  <dt>Я не чувствую мурлыканье</dt>
+  <dd>Проверьте, что вибрация включена в настройках самого телефона и что
+      телефон не работает в режиме энергосбережения. На экране
+      <em>Настройки</em> пункт <em>Сила вибрации</em> делает мурлыканье
+      сильнее или мягче, а <em>Синхронизация вибрации</em> совмещает вибрацию
+      со звуком на вашем телефоне.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Покупки и реклама</h2>
+<dl>
+  <dt>Покупка оплачена, но её нет</dt>
+  <dd><em>Настройки</em>, затем <em>Восстановить покупки</em>. Покупка привязана к вашей
+      учётной записи магазина, поэтому она ваша на каждом устройстве, где выполнен вход в эту учётную запись,
+      без дополнительной платы.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>Само приложение</h2>
+<dl>
+  <dt>Работает ли оно без интернета?</dt>
+  <dd>Полностью. Вся игра находится на устройстве, и ничто не зависит от
+      сети.</dd>
+
+  <dt>Как сменить язык</dt>
+  <dd><em>Настройки</em>, затем <em>Язык</em>. По умолчанию игра использует язык
+      устройства.</dd>
+
+  <dt data-kit="haptics">Вибрация в такт музыке</dt>
+  <dd data-kit="haptics"><em>Настройки</em>, затем <em>Чувствовать музыку</em>.
+      Телефон вибрирует в такт барабанам, так что музыку можно чувствовать и при
+      выключенном звуке. Лучше всего это работает после короткой калибровки, которую можно запустить
+      в любое время на экране <em>Синхронизация вибрации</em>.</dd>
+
+  <dt>Мой прогресс пропал</dt>
+  <dd>Прогресс хранится на устройстве и больше нигде, поэтому при удалении приложения или
+      переходе на новый телефон он не сохраняется. Напишите нам, что произошло и
+      как далеко вы продвинулись.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Связь с нами</h2>
+<p>
+  Что угодно (ошибка, уровень, который показался несправедливым, перевод, который звучит
+  странно) пишите на <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, и это прочитает человек.
+</p>
+</section>
+</main>
+
+<main data-lang="uk" lang="uk" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Усе нижче стосується <a href="./">Just PURRfect</a>. Якщо вашого запитання тут немає,
+  напишіть нам. Кожне повідомлення читає людина.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Як користуватися застосунком</h2>
+<dl>
+  <dt>Кіт у руках</dt>
+  <dd>Виберіть кота на полиці. У режимі <em>Гладити</em> проведіть пальцем по
+      котові, і він замуркоче: ви чуєте муркотіння і відчуваєте його в руці.
+      Гладьте далі, і муркотіння стане глибшим. Зупиніться, і кіт
+      заспокоїться.</dd>
+
+  <dt>Кіт поруч із вами</dt>
+  <dd>У режимі <em>Котячий режим</em> кіт муркоче сам, так часто або так
+      рідко, як ви виберете. Таймер зупинить його через заданий вами час.</dd>
+
+  <dt>Запис власного кота</dt>
+  <dd>Виберіть на полиці <em>Записати свого кота</em>, перебуваючи в тихій
+      кімнаті, і тримайте телефон близько до кота, поки він муркоче. Дайте
+      записові ім'я та фото свого кота, і ваш кіт з'явиться на полиці. Запис
+      залишається на вашому телефоні.</dd>
+
+  <dt>Я не відчуваю муркотіння</dt>
+  <dd>Перевірте, що вібрацію ввімкнено в налаштуваннях самого телефона і що
+      телефон не працює в режимі енергозбереження. На екрані <em>Опції</em>
+      пункт <em>Сила вібрації</em> робить муркотіння сильнішим або м'якшим, а
+      <em>Синхронізація вібрації</em> узгоджує вібрацію зі звуком на вашому
+      телефоні.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Покупки і реклама</h2>
+<dl>
+  <dt>Покупку оплачено, але її немає</dt>
+  <dd><em>Опції</em>, далі <em>Відновити покупки</em>. Покупка прив'язана до вашого
+      облікового запису в магазині застосунків, тож вона ваша на кожному пристрої, де виконано вхід у цей обліковий запис,
+      без додаткової плати.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>Сам застосунок</h2>
+<dl>
+  <dt>Чи працює він без інтернету?</dt>
+  <dd>Повністю. Уся гра міститься на пристрої, і ніщо не чекає на
+      мережу.</dd>
+
+  <dt>Як змінити мову</dt>
+  <dd><em>Опції</em>, далі <em>Мова</em>. Типово гра використовує мову
+      вашого пристрою.</dd>
+
+  <dt data-kit="haptics">Вібрація в такт музиці</dt>
+  <dd data-kit="haptics"><em>Опції</em>, далі <em>Відчувати музику</em>.
+      Телефон вібрує в такт барабанам, тож музику можна відчувати з
+      вимкненим звуком. Найкраще це працює після короткого калібрування, яке можна запустити
+      будь-коли на екрані <em>Синхронізація вібрації</em>.</dd>
+
+  <dt>Мій прогрес зник</dt>
+  <dd>Прогрес зберігається на пристрої і більше ніде, тому після видалення застосунку або
+      переходу на новий телефон він не переноситься. Напишіть нам, що сталося і
+      як далеко ви дійшли.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Контакти</h2>
+<p>
+  Будь-що (помилка, рівень, який здався нечесним, переклад, що звучить
+  дивно) надсилайте на <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, і це прочитає людина.
+</p>
+</section>
+</main>
+
+<main data-lang="nl" lang="nl" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Alles hieronder gaat over <a href="./">Just PURRfect</a>. Staat je vraag er niet bij,
+  schrijf ons dan. Elk bericht wordt door een mens gelezen.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>De app gebruiken</h2>
+<dl>
+  <dt>Een kat vasthouden</dt>
+  <dd>Kies een kat op de plank. In <em>Aaien</em> strijk je met een vinger over
+      de kat en hij spint: je hoort het gespin en voelt het in je hand. Blijf
+      aaien en het gespin wordt dieper. Stop, en de kat komt tot rust.</dd>
+
+  <dt>Een kat naast je laten liggen</dt>
+  <dd>In <em>Kattenmodus</em> spint de kat vanzelf, zo vaak of zo weinig als
+      je kiest. Een timer stopt hem na de tijd die je instelt.</dd>
+
+  <dt>Je eigen kat opnemen</dt>
+  <dd>Kies <em>Je kat opnemen</em> op de plank, in een stille kamer, en houd
+      de telefoon dicht bij je kat terwijl hij spint. Geef de opname de naam
+      en een foto van je kat, en je kat komt op de plank te staan. De opname
+      blijft op je telefoon.</dd>
+
+  <dt>Ik voel het gespin niet</dt>
+  <dd>Controleer of trillen aanstaat in de instellingen van de telefoon zelf
+      en of de telefoon niet in de energiebesparing staat. In <em>Opties</em>
+      maakt <em>Trilsterkte</em> het gespin sterker of zachter, en
+      <em>Triltiming</em> zet de trilling gelijk met het geluid op jouw
+      telefoon.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Aankopen en reclame</h2>
+<dl>
+  <dt>Ik heb betaald, en mijn aankoop is weg</dt>
+  <dd><em>Opties</em>, dan <em>Aankopen herstellen</em>. Een aankoop hoort bij je
+      winkelaccount, dus hij is van jou op elk apparaat dat bij dat account is
+      aangemeld, zonder verdere kosten.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>De app zelf</h2>
+<dl>
+  <dt>Werkt het zonder internet?</dt>
+  <dd>Helemaal. Het hele spel staat op het apparaat en niets wacht op een
+      netwerk.</dd>
+
+  <dt>De taal wijzigen</dt>
+  <dd><em>Opties</em>, dan <em>Taal</em>. Het spel volgt standaard je
+      apparaat.</dd>
+
+  <dt data-kit="haptics">Trilling die de muziek volgt</dt>
+  <dd data-kit="haptics"><em>Opties</em>, dan <em>Voel de muziek</em>. De
+      telefoon trilt mee met de drums, zodat je de muziek kunt voelen met het
+      geluid uit. Het werkt het best na een korte kalibratie, die je altijd kunt
+      starten via <em>Triltiming</em>.</dd>
+
+  <dt>Mijn voortgang is weg</dt>
+  <dd>Voortgang wordt op het apparaat bewaard en nergens anders, dus als je de app
+      verwijdert of naar een nieuwe telefoon overstapt, blijft hij achter. Schrijf ons
+      wat er is gebeurd en hoe ver je was.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Contact</h2>
+<p>
+  Alles (een fout, een level dat oneerlijk voelde, een vertaling die vreemd
+  leest) kan naar <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, en een mens leest het.
+</p>
+</section>
+</main>
+
+<main data-lang="sv" lang="sv" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Allt nedan handlar om <a href="./">Just PURRfect</a>. Om din fråga inte finns här,
+  skriv till oss. En människa läser varje meddelande.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Använda appen</h2>
+<dl>
+  <dt>Hålla en katt</dt>
+  <dd>Välj en katt på hyllan. I <em>Klappa</em> drar du ett finger längs katten
+      och den spinner: du hör spinnandet och känner det i handen. Fortsätt
+      klappa så blir spinnandet djupare. Sluta, så blir katten lugn.</dd>
+
+  <dt>Ha en katt bredvid dig</dt>
+  <dd>I <em>Kattläge</em> spinner katten av sig själv, så ofta eller så sällan
+      du vill. En timer stoppar den efter den tid du väljer.</dd>
+
+  <dt>Spela in din egen katt</dt>
+  <dd>Välj <em>Spela in din katt</em> på hyllan, i ett tyst rum, och håll
+      telefonen nära din katt medan den spinner. Ge inspelningen din katts
+      namn och foto, så får din katt en plats på hyllan. Inspelningen stannar
+      på din telefon.</dd>
+
+  <dt>Jag känner inte spinnandet</dt>
+  <dd>Kontrollera att vibration är påslagen i telefonens egna inställningar och
+      att telefonen inte är i strömsparläge. I <em>Alternativ</em> gör
+      <em>Vibrationsstyrka</em> spinnandet starkare eller mildare, och
+      <em>Vibrationstiming</em> får vibrationen att gå i takt med ljudet på din
+      telefon.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Köp och annonser</h2>
+<dl>
+  <dt>Jag har betalat, och mitt köp saknas</dt>
+  <dd><em>Alternativ</em> och sedan <em>Återställ köp</em>. Ett köp följer ditt
+      butikskonto, så det är ditt på varje enhet som är inloggad på det kontot,
+      utan extra kostnad.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>Själva appen</h2>
+<dl>
+  <dt>Fungerar den utan internet?</dt>
+  <dd>Helt och hållet. Hela spelet finns på enheten och inget väntar på ett
+      nätverk.</dd>
+
+  <dt>Byta språk</dt>
+  <dd><em>Alternativ</em> och sedan <em>Språk</em>. Spelet följer din enhet som
+      standard.</dd>
+
+  <dt data-kit="haptics">Vibration som följer musiken</dt>
+  <dd data-kit="haptics"><em>Alternativ</em> och sedan <em>Känn musiken</em>.
+      Telefonen vibrerar i takt med trummorna, så att musiken kan kännas med
+      ljudet av. Det fungerar bäst efter en kort kalibrering, som du kan köra
+      när som helst från <em>Vibrationstiming</em>.</dd>
+
+  <dt>Mina framsteg är borta</dt>
+  <dd>Framstegen lagras på enheten och ingen annanstans, så om du raderar appen eller
+      byter till en ny telefon följer de inte med. Skriv till oss om vad som hände och
+      hur långt du hade kommit.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Kontakt</h2>
+<p>
+  Vad som helst (ett fel, en nivå som kändes orättvis, en översättning som låter
+  konstig) skickas till <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, och en människa läser det.
+</p>
+</section>
+</main>
+
+<main data-lang="th" lang="th" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  ทุกอย่างด้านล่างนี้ เป็นเรื่องของ <a href="./">Just PURRfect</a> หากไม่พบคำถามของคุณที่นี่
+  เขียนถึงเราได้ ทุกข้อความมีคนอ่าน
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>การใช้แอป</h2>
+<dl>
+  <dt>อุ้มแมว</dt>
+  <dd>เลือกแมวบนชั้นวาง ใน <em>ลูบ</em> ให้ลากนิ้วไปตามตัวแมว แล้วแมวจะเพอร์
+      คุณจะได้ยินเสียงเพอร์และรู้สึกได้ในมือ ลูบต่อไป เสียงเพอร์จะลึกขึ้น
+      เมื่อหยุด แมวจะสงบลง</dd>
+
+  <dt>วางแมวไว้ข้างตัว</dt>
+  <dd>ใน <em>โหมดแมว</em> แมวจะเพอร์เอง บ่อยหรือนาน ๆ ครั้งตามที่คุณเลือก
+      ตัวจับเวลาจะหยุดแมวเมื่อครบเวลาที่คุณตั้งไว้</dd>
+
+  <dt>อัดเสียงแมวของคุณเอง</dt>
+  <dd>เลือก <em>อัดเสียงแมวของคุณ</em> บนชั้นวาง ในห้องที่เงียบ
+      แล้วถือโทรศัพท์ไว้ใกล้แมวขณะที่มันเพอร์
+      ใส่ชื่อและรูปถ่ายของแมวให้เสียงที่อัดไว้
+      แล้วแมวของคุณจะขึ้นไปอยู่บนชั้นวาง
+      เสียงที่อัดไว้จะอยู่ในโทรศัพท์ของคุณ</dd>
+
+  <dt>ฉันไม่รู้สึกถึงเสียงเพอร์</dt>
+  <dd>ตรวจดูว่าเปิดการสั่นไว้ในการตั้งค่าของโทรศัพท์เอง
+      และโทรศัพท์ไม่ได้อยู่ในโหมดประหยัดพลังงาน ใน <em>ตัวเลือก</em>
+      <em>ความแรงของการสั่น</em> ทำให้เสียงเพอร์แรงขึ้นหรือเบาลง และ
+      <em>จังหวะการสั่น</em> ปรับการสั่นให้ตรงกับเสียงบนโทรศัพท์ของคุณ</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>การซื้อและโฆษณา</h2>
+<dl>
+  <dt>ฉันจ่ายเงินแล้ว แต่สิ่งที่ซื้อหายไป</dt>
+  <dd><em>ตัวเลือก</em> แล้วไปที่ <em>กู้คืนการซื้อ</em> การซื้อผูกกับบัญชีร้านค้าของคุณ
+      จึงเป็นของคุณในทุกอุปกรณ์ที่ลงชื่อเข้าใช้บัญชีนั้น
+      โดยไม่มีค่าใช้จ่ายเพิ่ม</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>ตัวแอป</h2>
+<dl>
+  <dt>ใช้งานได้โดยไม่มีอินเทอร์เน็ตไหม</dt>
+  <dd>ได้ทั้งหมด เกมทั้งเกมอยู่ในอุปกรณ์ และไม่มีอะไรต้องรอ
+      เครือข่าย</dd>
+
+  <dt>การเปลี่ยนภาษา</dt>
+  <dd><em>ตัวเลือก</em> แล้วไปที่ <em>ภาษา</em> โดยค่าเริ่มต้น
+      เกมใช้ภาษาตามอุปกรณ์ของคุณ</dd>
+
+  <dt data-kit="haptics">การสั่นที่ตามเสียงเพลง</dt>
+  <dd data-kit="haptics"><em>ตัวเลือก</em> แล้วไปที่ <em>สัมผัสเสียงเพลง</em>
+      โทรศัพท์จะสั่นตามจังหวะกลอง จึงรู้สึกถึงเพลงได้แม้ปิดเสียง
+      ฟีเจอร์นี้ทำงานได้ดีที่สุดหลังการปรับเทียบสั้น ๆ
+      ซึ่งคุณทำได้ทุกเมื่อจาก <em>จังหวะการสั่น</em></dd>
+
+  <dt>ความคืบหน้าของฉันหายไป</dt>
+  <dd>ความคืบหน้าถูกเก็บในอุปกรณ์เท่านั้น ไม่มีที่อื่น การลบแอป
+      หรือย้ายไปโทรศัพท์เครื่องใหม่ จึงไม่ได้นำความคืบหน้าไปด้วย
+      เขียนถึงเรา เล่าว่าเกิดอะไรขึ้น และคุณเล่นไปถึงไหนแล้ว</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>ติดต่อ</h2>
+<p>
+  ทุกเรื่อง (ข้อผิดพลาด ด่านที่รู้สึกว่าไม่ยุติธรรม คำแปลที่อ่านแล้วแปลก)
+  ส่งมาได้ที่ <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a> และมีคนอ่าน
+</p>
+</section>
+</main>
+
+<main data-lang="vi" lang="vi" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  Mọi nội dung bên dưới là về <a href="./">Just PURRfect</a>. Nếu câu hỏi của bạn không có ở đây,
+  hãy viết thư cho chúng tôi. Mỗi tin nhắn đều có người đọc.
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>Sử dụng ứng dụng</h2>
+<dl>
+  <dt>Ôm một chú mèo</dt>
+  <dd>Chọn một chú mèo trên kệ. Trong <em>Vuốt ve</em>, hãy lướt ngón tay dọc
+      theo mình mèo và nó sẽ kêu gừ gừ: bạn nghe thấy tiếng gừ gừ và cảm nhận
+      nó trong tay. Tiếp tục vuốt ve và tiếng gừ gừ sẽ trầm hơn. Dừng lại, và
+      chú mèo sẽ yên lại.</dd>
+
+  <dt>Để mèo bên cạnh bạn</dt>
+  <dd>Trong <em>Chế độ mèo</em>, mèo tự kêu gừ gừ, thường xuyên hay hiếm khi
+      là tùy bạn chọn. Bộ hẹn giờ sẽ dừng nó sau khoảng thời gian bạn đặt.</dd>
+
+  <dt>Thu âm mèo của chính bạn</dt>
+  <dd>Chọn <em>Thu âm mèo của bạn</em> trên kệ, trong một căn phòng yên tĩnh,
+      và giữ điện thoại gần mèo trong lúc nó kêu gừ gừ. Đặt tên và ảnh của mèo
+      cho bản thu âm, và mèo của bạn sẽ có mặt trên kệ. Bản thu âm nằm lại
+      trên điện thoại của bạn.</dd>
+
+  <dt>Tôi không cảm nhận được tiếng gừ gừ</dt>
+  <dd>Hãy kiểm tra rằng rung đã được bật trong phần cài đặt của chính điện
+      thoại và điện thoại không ở chế độ tiết kiệm pin. Trong
+      <em>Tùy chọn</em>, <em>Cường độ rung</em> làm tiếng gừ gừ mạnh hơn hoặc
+      nhẹ hơn, còn <em>Thời điểm rung</em> làm cho rung khớp với âm thanh trên
+      điện thoại của bạn.</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>Giao dịch mua và quảng cáo</h2>
+<dl>
+  <dt>Tôi đã trả tiền mà không thấy món đã mua</dt>
+  <dd><em>Tùy chọn</em>, rồi <em>Khôi phục giao dịch mua</em>. Giao dịch mua đi theo tài khoản
+      cửa hàng của bạn, nên nó là của bạn trên mọi thiết bị đăng nhập tài khoản đó,
+      không mất thêm chi phí.</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>Về ứng dụng</h2>
+<dl>
+  <dt>Ứng dụng có hoạt động khi không có internet không?</dt>
+  <dd>Hoàn toàn được. Toàn bộ trò chơi nằm trên thiết bị và không có gì phải chờ
+      mạng.</dd>
+
+  <dt>Đổi ngôn ngữ</dt>
+  <dd><em>Tùy chọn</em>, rồi <em>Ngôn ngữ</em>. Theo mặc định, trò chơi dùng ngôn ngữ
+      của thiết bị.</dd>
+
+  <dt data-kit="haptics">Rung theo nhạc</dt>
+  <dd data-kit="haptics"><em>Tùy chọn</em>, rồi <em>Cảm nhận âm nhạc</em>. Điện
+      thoại rung theo nhịp trống, nên có thể cảm nhận được nhạc khi
+      tắt tiếng. Tính năng hoạt động tốt nhất sau một lần hiệu chỉnh ngắn, bạn có thể chạy
+      bất cứ lúc nào từ <em>Thời điểm rung</em>.</dd>
+
+  <dt>Tiến trình của tôi đã mất</dt>
+  <dd>Tiến trình được lưu trên thiết bị và không ở đâu khác, nên xóa ứng dụng hoặc
+      chuyển sang điện thoại mới sẽ không mang nó theo. Hãy viết thư cho chúng tôi, kể chuyện gì đã xảy ra và
+      bạn đã chơi đến đâu.</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>Liên hệ</h2>
+<p>
+  Bất cứ điều gì (một lỗi, một màn chơi có vẻ không công bằng, một câu dịch đọc
+  lạ tai) xin gửi đến <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>, và sẽ có người đọc.
+</p>
+</section>
+</main>
+
+<main data-lang="zh-Hant" lang="zh-Hant" dir="ltr">
+<section data-section="intro">
+<p class="intro">
+  以下內容都和 <a href="./">Just PURRfect</a> 有關。如果這裡沒有你的問題，請寫信給我們。每一則訊息都有真人閱讀。
+</p>
+</section>
+
+<section data-section="playing" data-game="written">
+<h2>使用方式</h2>
+<dl>
+  <dt>把貓捧在手裡</dt>
+  <dd>選一隻架子上的貓。在<em>撫摸</em>中，用手指順著貓的身體滑過，牠就會打呼嚕：你會聽到呼嚕聲，手裡也感覺得到。繼續撫摸，呼嚕聲會越來越深沉。停下來，貓就會平靜下來。</dd>
+
+  <dt>讓貓待在你身邊</dt>
+  <dd>在<em>貓咪模式</em>中，貓會自己打呼嚕，要經常還是很少，由你決定。計時器會在你設定的時間到了之後讓牠停下來。</dd>
+
+  <dt>錄下你自己的貓</dt>
+  <dd>在安靜的房間裡，選架子上的<em>錄下你的貓</em>，趁你的貓打呼嚕時把手機拿近牠。為錄音加上貓的名字和照片，你的貓就會出現在架子上。錄音只留在你的手機裡。</dd>
+
+  <dt>我感覺不到呼嚕聲</dt>
+  <dd>請確認手機本身的設定已開啟震動，而且手機沒有開啟省電模式。在<em>選項</em>中，<em>震動強度</em>可以讓呼嚕聲更強或更輕柔，<em>震動時機</em>可以讓震動和你手機上的聲音對齊。</dd>
+</dl>
+</section>
+
+<section data-section="money-questions" data-kit="purchases">
+<h2>購買與廣告</h2>
+<dl>
+  <dt>我付了錢，但購買的項目不見了</dt>
+  <dd>進入<em>選項</em>，再選<em>回復購買項目</em>。購買的項目會跟著你的商店帳號，所以在登入同一個帳號的每一部裝置上都是你的，不需要再付費。</dd>
+
+</dl>
+</section>
+
+<section data-section="app">
+<h2>App 本身</h2>
+<dl>
+  <dt>沒有網路也能用嗎？</dt>
+  <dd>完全可以。整個遊戲都在裝置上，沒有任何東西需要等待網路。</dd>
+
+  <dt>更改語言</dt>
+  <dd>進入<em>選項</em>，再選<em>語言</em>。遊戲預設會跟隨你的裝置。</dd>
+
+  <dt data-kit="haptics">跟著音樂的震動</dt>
+  <dd data-kit="haptics">進入<em>選項</em>，再選<em>感受音樂</em>。手機會跟著鼓聲震動，所以關掉聲音也能感受到音樂。簡短校準之後效果最好，你隨時可以從<em>震動時機</em>進行校準。</dd>
+
+  <dt>我的進度不見了</dt>
+  <dd>進度只儲存在裝置上，沒有存在別的地方，所以刪除 App 或換新手機都不會把進度帶過去。請寫信告訴我們發生了什麼事，以及你玩到了哪裡。</dd>
+</dl>
+</section>
+
+<section data-section="contact">
+<h2>聯絡我們</h2>
+<p>
+  任何事情（故障、感覺不公平的關卡、讀起來怪怪的翻譯）都可以寄到 <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a>，會有真人閱讀。
+</p>
+</section>
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Major Computing &middot; <span data-lang="en" class="on"><a href="./">The game</a> &middot; <a href="privacy.html">Privacy Policy</a></span><span data-lang="fr"><a href="./">Le jeu</a> &middot; <a href="privacy.html">Confidentialité</a></span><span data-lang="es"><a href="./">El juego</a> &middot; <a href="privacy.html">Privacidad</a></span><span data-lang="de"><a href="./">Das Spiel</a> &middot; <a href="privacy.html">Datenschutz</a></span><span data-lang="it"><a href="./">Il gioco</a> &middot; <a href="privacy.html">Privacy</a></span><span data-lang="pl"><a href="./">Gra</a> &middot; <a href="privacy.html">Prywatność</a></span><span data-lang="pt"><a href="./">O jogo</a> &middot; <a href="privacy.html">Privacidade</a></span><span data-lang="tr"><a href="./">Oyun</a> &middot; <a href="privacy.html">Gizlilik</a></span><span data-lang="id"><a href="./">Gimnya</a> &middot; <a href="privacy.html">Privasi</a></span><span data-lang="ja"><a href="./">ゲームについて</a> &middot; <a href="privacy.html">プライバシー</a></span><span data-lang="ko"><a href="./">게임 소개</a> &middot; <a href="privacy.html">개인정보</a></span><span data-lang="hi"><a href="./">खेल</a> &middot; <a href="privacy.html">गोपनीयता</a></span><span data-lang="zh"><a href="./">游戏</a> &middot; <a href="privacy.html">隐私政策</a></span><span data-lang="ru"><a href="./">Игра</a> &middot; <a href="privacy.html">Политика конфиденциальности</a></span><span data-lang="uk"><a href="./">Гра</a> &middot; <a href="privacy.html">Політика конфіденційності</a></span><span data-lang="nl"><a href="./">Het spel</a> &middot; <a href="privacy.html">Privacybeleid</a></span><span data-lang="sv"><a href="./">Spelet</a> &middot; <a href="privacy.html">Integritetspolicy</a></span><span data-lang="th"><a href="./">เกม</a> &middot; <a href="privacy.html">นโยบายความเป็นส่วนตัว</a></span><span data-lang="vi"><a href="./">Trò chơi</a> &middot; <a href="privacy.html">Chính sách quyền riêng tư</a></span><span data-lang="zh-Hant"><a href="./">遊戲</a> &middot; <a href="privacy.html">隱私權政策</a></span> &middot;
+       <a href="mailto:games@majorcomputing.ca">games@majorcomputing.ca</a></p>
+  </div>
+</footer>
+
+<script>
+  var STORAGE_KEY = "just-purrfect-lang";
+  (function () {
+    var picker = document.getElementById('lang');
+    var codes = Array.prototype.map.call(picker.options, function (o) { return o.value; });
+    function match(tag) {
+      tag = String(tag || '').toLowerCase();
+      for (var i = 0; i < codes.length; i++) if (tag === codes[i].toLowerCase()) return codes[i];
+      for (var j = 0; j < codes.length; j++)
+        if (tag.split('-')[0] === codes[j].toLowerCase().split('-')[0]) return codes[j];
+      return null;
+    }
+    function choose(code, remember) {
+      if (codes.indexOf(code) < 0) return;
+      var all = document.querySelectorAll('[data-lang]');
+      for (var i = 0; i < all.length; i++)
+        all[i].classList.toggle('on', all[i].getAttribute('data-lang') === code);
+      picker.value = code;
+      var option = picker.options[picker.selectedIndex];
+      document.documentElement.lang = code;
+      document.documentElement.dir = option.getAttribute('data-dir') || 'ltr';
+      document.title = document.title.replace(/^[^\u00b7]*\u00b7/, option.getAttribute('data-title') + ' \u00b7');
+      if (remember) { try { localStorage.setItem(STORAGE_KEY, code); } catch (e) {} }
+    }
+    picker.addEventListener('change', function () { choose(picker.value, true); });
+    var wanted = null;
+    try {
+      var query = /[?&]lang=([A-Za-z-]+)/.exec(location.search);
+      wanted = match(query ? query[1] : location.hash.slice(1));
+    } catch (e) {}
+    if (!wanted) { try { wanted = match(localStorage.getItem(STORAGE_KEY)); } catch (e) {} }
+    var tags = navigator.languages || [navigator.language || 'en'];
+    for (var t = 0; !wanted && t < tags.length; t++) wanted = match(tags[t]);
+    if (wanted) choose(wanted, false);
+  }());
+</script>
+
+</body>
+</html>
