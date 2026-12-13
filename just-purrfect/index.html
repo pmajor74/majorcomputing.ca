@@ -65,6 +65,12 @@
   .phone { flex: 0 0 auto; width: min(260px, 62vw); border-radius: 34px; padding: 9px; background: #0b0b0e;
            border: 1px solid #3b3b47; box-shadow: 0 24px 60px rgba(0,0,0,.55), 0 0 0 1px rgba(226,180,87,.08); }
   .phone .screen { display: block; width: 100%; height: auto; border-radius: 26px; }
+  .phone { position: relative; }
+  .sound { position: absolute; left: 50%; bottom: -19px; transform: translateX(-50%); font: inherit; font-size: 14px;
+           font-weight: 600; padding: 8px 18px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+           color: #17130a; background: var(--accent); border: 0; box-shadow: 0 6px 18px rgba(0,0,0,.5); }
+  .sound[aria-pressed="true"] { background: #2a2a33; color: var(--text);
+                                box-shadow: 0 0 0 1px #4a4a58, 0 6px 18px rgba(0,0,0,.5); }
   .hero-phone { order: 2; width: min(290px, 64vw); transform: rotate(3deg); }
   @media (max-width: 760px) {
     header.with-hero { flex-direction: column; align-items: flex-start; gap: 32px; }
@@ -97,7 +103,7 @@
     </nav>
   </div>
   <header class="wrap title home with-hero">
-    <div class="phone hero-phone"><img class="screen" src="img/shot-cat-purring.jpg" alt="A cat on the screen, purring under a finger" width="540" height="1169" loading="lazy"></div>
+    <div class="phone hero-phone"><video class="screen" src="img/clip-stroke.mp4" poster="img/clip-stroke.jpg" aria-label="A cat on the screen, purring under a finger" width="540" height="1168" autoplay muted loop playsinline preload="metadata"></video><button class="sound" type="button" aria-pressed="false" data-off="Sound off">Hear it purr</button></div>
     <div class="say">
     <img class="icon" src="img/icon.png" alt="" width="96" height="96">
     <h1><span data-lang="en" class="on">Just PURRfect</span><span data-lang="fr">Just PURRfect</span><span data-lang="es">Just PURRfect</span><span data-lang="de">Just PURRfect</span><span data-lang="it">Just PURRfect</span><span data-lang="pl">Just PURRfect</span><span data-lang="pt">Just PURRfect</span><span data-lang="tr">Just PURRfect</span><span data-lang="id">Just PURRfect</span><span data-lang="ja">Just PURRfect</span><span data-lang="ko">Just PURRfect</span><span data-lang="hi">Just PURRfect</span><span data-lang="zh">Just PURRfect</span><span data-lang="ru">Just PURRfect</span><span data-lang="uk">Just PURRfect</span><span data-lang="nl">Just PURRfect</span><span data-lang="sv">Just PURRfect</span><span data-lang="th">Just PURRfect</span><span data-lang="vi">Just PURRfect</span><span data-lang="zh-Hant">Just PURRfect</span></h1>
@@ -146,7 +152,7 @@
     <div class="words"><h2>Company while you rest</h2><p>Leave a cat beside you in Cat mode and it purrs when it pleases, often or seldom. Set a timer and let it keep you company while you read, work or fall asleep.</p></div>
   </section>
   <section class="feature">
-    <div class="phone"><img class="screen" src="img/shot-mini-room.jpg" alt="A small cat sitting in a room of its own" width="540" height="1169" loading="lazy"></div>
+    <div class="phone"><video class="screen" src="img/clip-room.mp4" poster="img/clip-room.jpg" aria-label="A small cat sitting in a room of its own" width="540" height="1168" autoplay muted loop playsinline preload="metadata"></video></div>
     <div class="words"><h2>A little cat at home</h2><p>Each cat has a small one of its own, in a room you can look into. Feed it, play with it, and it purrs there too.</p></div>
   </section>
   <p class="closing">It works with no connection. There is no account, no advertising, and nothing you record leaves your phone.</p>
@@ -198,6 +204,22 @@
     var tags = navigator.languages || [navigator.language || 'en'];
     for (var t = 0; !wanted && t < tags.length; t++) wanted = match(tags[t]);
     if (wanted) choose(wanted, false);
+  }());
+  (function () {
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    Array.prototype.forEach.call(document.querySelectorAll('video.screen'), function (film) {
+      if (still) { film.removeAttribute('autoplay'); film.pause(); film.controls = true; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('button.sound'), function (button) {
+      var film = button.parentNode.querySelector('video');
+      var on = button.textContent, off = button.getAttribute('data-off') || on;
+      button.addEventListener('click', function () {
+        film.muted = !film.muted;
+        if (!film.muted) film.play();
+        button.setAttribute('aria-pressed', String(!film.muted));
+        button.textContent = film.muted ? on : off;
+      });
+    });
   }());
 </script>
 
