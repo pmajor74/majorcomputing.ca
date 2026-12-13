@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Just PURRfect &middot; Major Computing</title>
 <meta name="description" content="A purring cat in your hand: stroke it, and feel it purr.">
+<link rel="icon" href="img/icon.png" type="image/png">
 <style>
   :root {
     --bg: #14141A; --surface: #20202A; --rule: #2E2E3A;
@@ -56,6 +57,33 @@
   .card { display: block; padding: 18px 22px; border-radius: 12px; border: 1px solid var(--rule);
           background: var(--surface); color: var(--accent); font-weight: 600; text-decoration: none; }
   .card:hover, .card:focus-visible { border-color: var(--accent); }
+  .top { background: radial-gradient(120% 140% at 80% 0%, #3a2a14 0%, var(--surface) 55%); }
+  header.with-hero { display: flex; align-items: center; gap: 48px; padding: 44px 0 52px; }
+  header.with-hero .say { flex: 1 1 22rem; min-width: 0; }
+  header.with-hero h1 { font-size: clamp(38px, 6vw, 64px); letter-spacing: -0.01em; }
+  header.with-hero .tagline { font-size: clamp(19px, 2.2vw, 24px); line-height: 1.45; margin-top: 12px; }
+  .phone { flex: 0 0 auto; width: min(260px, 62vw); border-radius: 34px; padding: 9px; background: #0b0b0e;
+           border: 1px solid #3b3b47; box-shadow: 0 24px 60px rgba(0,0,0,.55), 0 0 0 1px rgba(226,180,87,.08); }
+  .phone .screen { display: block; width: 100%; height: auto; border-radius: 26px; }
+  .hero-phone { order: 2; width: min(290px, 64vw); transform: rotate(3deg); }
+  @media (max-width: 760px) {
+    header.with-hero { flex-direction: column; align-items: flex-start; gap: 32px; }
+    .hero-phone { order: 0; align-self: center; transform: none; }
+  }
+  .showcase { padding: 20px 0 8px; }
+  .lead { width: min(40rem, 100%); margin: 40px auto 8px; text-align: center; font-size: clamp(19px, 2.4vw, 23px);
+          line-height: 1.6; color: var(--text); }
+  .feature { display: flex; align-items: center; gap: 56px; padding: 44px 0; border-top: 1px solid var(--rule);
+             margin: 44px auto 0; max-width: 52rem; }
+  .feature:nth-of-type(even) { flex-direction: row-reverse; }
+  .feature .words { flex: 1 1 20rem; min-width: 0; }
+  .feature h2 { font-size: clamp(24px, 3.4vw, 34px); line-height: 1.2; margin: 0 0 12px; }
+  .feature p { margin: 0; font-size: 18px; color: var(--text); opacity: .86; max-width: 30rem; }
+  @media (max-width: 760px) {
+    .feature, .feature:nth-of-type(even) { flex-direction: column; gap: 28px; text-align: center; }
+    .feature p { margin-inline: auto; }
+  }
+  .closing { text-align: center; color: var(--muted); font-size: 16px; margin: 36px auto 0; max-width: 36rem; }
 </style>
 </head>
 <body>
@@ -68,7 +96,10 @@
       <a href="privacy.html"><span data-lang="en" class="on">Privacy Policy</span><span data-lang="fr">Confidentialité</span><span data-lang="es">Privacidad</span><span data-lang="de">Datenschutz</span><span data-lang="it">Privacy</span><span data-lang="pl">Prywatność</span><span data-lang="pt">Privacidade</span><span data-lang="tr">Gizlilik</span><span data-lang="id">Privasi</span><span data-lang="ja">プライバシー</span><span data-lang="ko">개인정보</span><span data-lang="hi">गोपनीयता</span><span data-lang="zh">隐私政策</span><span data-lang="ru">Политика конфиденциальности</span><span data-lang="uk">Політика конфіденційності</span><span data-lang="nl">Privacybeleid</span><span data-lang="sv">Integritetspolicy</span><span data-lang="th">นโยบายความเป็นส่วนตัว</span><span data-lang="vi">Chính sách quyền riêng tư</span><span data-lang="zh-Hant">隱私權政策</span></a>
     </nav>
   </div>
-  <header class="read title home">
+  <header class="wrap title home with-hero">
+    <div class="phone hero-phone"><img class="screen" src="img/shot-cat-purring.jpg" alt="A cat on the screen, purring under a finger" width="540" height="1169" loading="lazy"></div>
+    <div class="say">
+    <img class="icon" src="img/icon.png" alt="" width="96" height="96">
     <h1><span data-lang="en" class="on">Just PURRfect</span><span data-lang="fr">Just PURRfect</span><span data-lang="es">Just PURRfect</span><span data-lang="de">Just PURRfect</span><span data-lang="it">Just PURRfect</span><span data-lang="pl">Just PURRfect</span><span data-lang="pt">Just PURRfect</span><span data-lang="tr">Just PURRfect</span><span data-lang="id">Just PURRfect</span><span data-lang="ja">Just PURRfect</span><span data-lang="ko">Just PURRfect</span><span data-lang="hi">Just PURRfect</span><span data-lang="zh">Just PURRfect</span><span data-lang="ru">Just PURRfect</span><span data-lang="uk">Just PURRfect</span><span data-lang="nl">Just PURRfect</span><span data-lang="sv">Just PURRfect</span><span data-lang="th">Just PURRfect</span><span data-lang="vi">Just PURRfect</span><span data-lang="zh-Hant">Just PURRfect</span></h1>
     <p class="tagline"><span data-lang="en" class="on">A purring cat in your hand: stroke it, and feel it purr.</span><span data-lang="fr">Un chat qui ronronne dans votre main : caressez-le et sentez-le ronronner.</span><span data-lang="es">Un gato que ronronea en tu mano: acarícialo y siente su ronroneo.</span><span data-lang="de">Eine schnurrende Katze in Ihrer Hand: Streicheln Sie sie und spüren Sie ihr Schnurren.</span><span data-lang="it">Un gatto che fa le fusa nella tua mano: accarezzalo e senti le sue fusa.</span><span data-lang="pl">Mruczący kot w Twojej dłoni: pogłaszcz go i poczuj, jak mruczy.</span><span data-lang="pt">Um gato ronronando na sua mão: faça carinho e sinta o ronrom.</span><span data-lang="tr">Avucunuzda mırlayan bir kedi: onu okşayın ve mırıltısını hissedin.</span><span data-lang="id">Kucing yang mendengkur di tangan Anda: elus dia, dan rasakan dengkurannya.</span><span data-lang="ja">手の中でゴロゴロいう猫。なでると、ゴロゴロが手に伝わります。</span><span data-lang="ko">손안에서 골골거리는 고양이: 쓰다듬고 골골송을 느껴 보세요.</span><span data-lang="hi">आपके हाथ में घुरघुराती बिल्ली: उसे सहलाएँ और उसकी घुरघुराहट महसूस करें।</span><span data-lang="zh">手心里一只会打呼噜的猫：抚摸它，感受它的呼噜声。</span><span data-lang="ru">Мурлычущая кошка у вас в руке: погладьте её и почувствуйте, как она мурлычет.</span><span data-lang="uk">Муркотливий кіт у вашій руці: погладьте його й відчуйте, як він муркоче.</span><span data-lang="nl">Een spinnende kat in je hand: aai hem en voel hem spinnen.</span><span data-lang="sv">En spinnande katt i din hand: klappa den och känn hur den spinner.</span><span data-lang="th">แมวที่เพอร์อยู่ในมือคุณ แค่ลูบ ก็รู้สึกได้ว่ามันเพอร์</span><span data-lang="vi">Một chú mèo kêu gừ gừ trong tay bạn: vuốt ve nó và cảm nhận tiếng gừ gừ.</span><span data-lang="zh-Hant">捧在手裡的一隻貓：撫摸牠，感受牠打呼嚕。</span></p>
     <div class="picker">
@@ -96,7 +127,29 @@
       <option value="zh-Hant" data-dir="ltr" data-title="Just PURRfect">繁體中文</option>
       </select>
     </div>
+    </div>
   </header>
+</div>
+
+<div class="wrap showcase" lang="en" dir="ltr">
+  <p class="lead">Run a finger along its fur and the purr begins: in your ear, and in your hand. The phone purrs with the cat, breath for breath.</p>
+  <section class="feature">
+    <div class="phone"><img class="screen" src="img/shot-shelf-yours.jpg" alt="The shelf, with a cat of your own on it" width="540" height="1169" loading="lazy"></div>
+    <div class="words"><h2>Your own cat, kept</h2><p>Hold your phone close while your cat purrs, and the app keeps the purr: how it sounds, and how it feels. Give it your cat&#x27;s name and photo.</p></div>
+  </section>
+  <section class="feature">
+    <div class="phone"><img class="screen" src="img/shot-recording.jpg" alt="Recording a cat&#x27;s purr" width="540" height="1169" loading="lazy"></div>
+    <div class="words"><h2>A real purr, pulse by pulse</h2><p>Every purr is a real recording. The vibration is made from the sound itself, so what you feel is what you hear.</p></div>
+  </section>
+  <section class="feature">
+    <div class="phone"><img class="screen" src="img/shot-cat-mode.jpg" alt="Cat mode, with how often the cat purrs and a timer" width="540" height="1169" loading="lazy"></div>
+    <div class="words"><h2>Company while you rest</h2><p>Leave a cat beside you in Cat mode and it purrs when it pleases, often or seldom. Set a timer and let it keep you company while you read, work or fall asleep.</p></div>
+  </section>
+  <section class="feature">
+    <div class="phone"><img class="screen" src="img/shot-mini-room.jpg" alt="A small cat sitting in a room of its own" width="540" height="1169" loading="lazy"></div>
+    <div class="words"><h2>A little cat at home</h2><p>Each cat has a small one of its own, in a room you can look into. Feed it, play with it, and it purrs there too.</p></div>
+  </section>
+  <p class="closing">It works with no connection. There is no account, no advertising, and nothing you record leaves your phone.</p>
 </div>
 
 <div class="read cards">
